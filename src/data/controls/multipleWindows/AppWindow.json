@@ -1,0 +1,52 @@
+{
+  "id": "AppWindow",
+  "title": "AppWindow",
+  "groupId": "MultipleWindows",
+  "isNew": true,
+  "isUpdated": false,
+  "tags": [
+    "window management",
+    "windowing"
+  ],
+  "docs": [
+    {
+      "title": "AppWindow - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.windowing.appwindow"
+    },
+    {
+      "title": "Window - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.window"
+    },
+    {
+      "title": "AppWindowPresenter - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.windowing.appwindowpresenter"
+    },
+    {
+      "title": "OverlappedPresenter - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.windowing.overlappedpresenter"
+    },
+    {
+      "title": "FullScreenPresenter - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.windowing.fullscreenpresenter"
+    },
+    {
+      "title": "CompactOverlayPresenter - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.windowing.compactoverlaypresenter"
+    },
+    {
+      "title": "Manage app windows",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/manage-app-windows"
+    },
+    {
+      "title": "Windowing overview",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/windowing-overview"
+    }
+  ],
+  "related": [
+    "AppWindowTitleBar",
+    "TitleBar",
+    "Windowing"
+  ],
+  "fidelity": "native-api",
+  "zhTitle": "应用窗口 API"
+}

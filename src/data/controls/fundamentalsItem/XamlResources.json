@@ -1,0 +1,36 @@
+{
+  "id": "XamlResources",
+  "title": "Resources",
+  "groupId": "FundamentalsItem",
+  "isNew": true,
+  "isUpdated": false,
+  "tags": [
+    "ResourceDictionary",
+    "StaticResource",
+    "ThemeResource",
+    "SetThemeResourceBinding",
+    "Resources",
+    "lightweight styling"
+  ],
+  "docs": [
+    {
+      "title": "ResourceDictionary and XAML resource references",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/platform/xaml/xaml-resource-dictionary"
+    },
+    {
+      "title": "ResourceDictionary - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.resourcedictionary"
+    },
+    {
+      "title": "XAML theme resources",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/platform/xaml/xaml-theme-resources"
+    }
+  ],
+  "related": [
+    "XamlStyles",
+    "Templates",
+    "Binding"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "XAML 资源字典"
+}

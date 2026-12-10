@@ -1,0 +1,25 @@
+{
+  "id": "ContentIsland",
+  "title": "ContentIsland",
+  "groupId": "System",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "content island",
+    "hosting",
+    "interop"
+  ],
+  "docs": [
+    {
+      "title": "ContentIsland - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.content.contentisland"
+    },
+    {
+      "title": "Content islands",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/composition/content-island"
+    }
+  ],
+  "related": [],
+  "fidelity": "native-api",
+  "zhTitle": "内容孤岛宿主"
+}

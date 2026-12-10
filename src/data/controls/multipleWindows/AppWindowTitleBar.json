@@ -1,0 +1,28 @@
+{
+  "id": "AppWindowTitleBar",
+  "title": "AppWindowTitleBar",
+  "groupId": "MultipleWindows",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "title bar",
+    "caption",
+    "custom title bar"
+  ],
+  "docs": [
+    {
+      "title": "AppWindowTitleBar - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.windowing.appwindowtitlebar"
+    },
+    {
+      "title": "Customize the title bar",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/title-bar"
+    }
+  ],
+  "related": [
+    "AppWindow",
+    "TitleBar"
+  ],
+  "fidelity": "native-api",
+  "zhTitle": "窗口标题栏定制"
+}

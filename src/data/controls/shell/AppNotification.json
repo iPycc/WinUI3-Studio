@@ -1,0 +1,36 @@
+{
+  "id": "AppNotification",
+  "title": "App notifications",
+  "groupId": "Shell",
+  "isNew": true,
+  "isUpdated": false,
+  "tags": [
+    "toast",
+    "notification",
+    "Action Center",
+    "toast notification"
+  ],
+  "docs": [
+    {
+      "title": "AppNotification - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.windows.appnotifications.appnotification"
+    },
+    {
+      "title": "AppNotificationManager - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.windows.appnotifications.appnotificationmanager"
+    },
+    {
+      "title": "AppNotificationBuilder - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.windows.appnotifications.builder.appnotificationbuilder"
+    },
+    {
+      "title": "Toast notifications",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/notifications/app-notifications/"
+    }
+  ],
+  "related": [
+    "BadgeNotificationManager"
+  ],
+  "fidelity": "native-api",
+  "zhTitle": "应用 Toast 通知"
+}

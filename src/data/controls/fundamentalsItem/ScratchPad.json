@@ -1,0 +1,21 @@
+{
+  "id": "ScratchPad",
+  "title": "Scratch Pad",
+  "groupId": "FundamentalsItem",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "playground",
+    "sandbox",
+    "test markup"
+  ],
+  "docs": [
+    {
+      "title": "XamlReader - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.markup.xamlreader"
+    }
+  ],
+  "related": [],
+  "fidelity": "web-sim",
+  "zhTitle": "XAML 演练场"
+}

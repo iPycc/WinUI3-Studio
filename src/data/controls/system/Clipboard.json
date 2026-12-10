@@ -1,0 +1,31 @@
+{
+  "id": "Clipboard",
+  "title": "Clipboard",
+  "groupId": "System",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "copy",
+    "paste",
+    "cut"
+  ],
+  "docs": [
+    {
+      "title": "Clipboard - API",
+      "uri": "https://learn.microsoft.com/uwp/api/windows.applicationmodel.datatransfer.clipboard"
+    },
+    {
+      "title": "ClipboardContentOptions - API",
+      "uri": "https://learn.microsoft.com/uwp/api/windows.applicationmodel.datatransfer.clipboardcontentoptions"
+    },
+    {
+      "title": "Copy and paste - Guide",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/communication/copy-and-paste"
+    }
+  ],
+  "related": [
+    "StoragePickers"
+  ],
+  "fidelity": "native-api",
+  "zhTitle": "系统剪贴板"
+}

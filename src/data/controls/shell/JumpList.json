@@ -1,0 +1,30 @@
+{
+  "id": "JumpList",
+  "title": "JumpList",
+  "groupId": "Shell",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "jump list",
+    "taskbar",
+    "recent",
+    "tasks"
+  ],
+  "docs": [
+    {
+      "title": "JumpList - API",
+      "uri": "https://learn.microsoft.com/uwp/api/windows.ui.startscreen.jumplist"
+    },
+    {
+      "title": "JumpListItem - API",
+      "uri": "https://learn.microsoft.com/uwp/api/windows.ui.startscreen.jumplistitem"
+    },
+    {
+      "title": "Jump lists",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/windows-integration/jump-list"
+    }
+  ],
+  "related": [],
+  "fidelity": "native-api",
+  "zhTitle": "任务栏跳转列表"
+}

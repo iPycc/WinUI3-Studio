@@ -1,0 +1,32 @@
+{
+  "id": "BadgeNotificationManager",
+  "title": "Badge notifications",
+  "groupId": "Shell",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "taskbar badge",
+    "badge",
+    "notification badge"
+  ],
+  "docs": [
+    {
+      "title": "BadgeNotificationManager - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.windows.badgenotifications.badgenotificationmanager"
+    },
+    {
+      "title": "BadgeNotificationGlyph Enum",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.windows.badgenotifications.badgenotificationglyph"
+    },
+    {
+      "title": "Badge notifications",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/notifications/badges#set-a-badge-in-a-windows-app-sdk-app"
+    }
+  ],
+  "related": [
+    "AppNotification",
+    "InfoBadge"
+  ],
+  "fidelity": "native-api",
+  "zhTitle": "任务栏角标通知"
+}

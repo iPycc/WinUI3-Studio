@@ -1,0 +1,40 @@
+{
+  "id": "TitleBar",
+  "title": "TitleBar",
+  "groupId": "MultipleWindows",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "title bar",
+    "caption bar",
+    "custom title bar"
+  ],
+  "docs": [
+    {
+      "title": "TitleBar - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.titlebar"
+    },
+    {
+      "title": "TitleBar control",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/title-bar"
+    },
+    {
+      "title": "Customize drag regions",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/title-bar#customize-drag-regions"
+    },
+    {
+      "title": "Title bar customization",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/title-bar"
+    },
+    {
+      "title": "Title bar - design guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/design/basics/titlebar-design"
+    }
+  ],
+  "related": [
+    "AppWindow",
+    "AppWindowTitleBar"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "标题栏控件"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "AccessibilityColorContrast",
+  "title": "Color Contrast",
+  "groupId": "AccessibilityItem",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "high contrast",
+    "WCAG",
+    "accessibility"
+  ],
+  "docs": [
+    {
+      "title": "Accessibility overview",
+      "uri": "https://learn.microsoft.com/windows/apps/design/accessibility/accessibility-overview"
+    },
+    {
+      "title": "Automation Properties - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.automation.automationproperties"
+    }
+  ],
+  "related": [],
+  "fidelity": "web-sim",
+  "zhTitle": "色彩对比度规范"
+}

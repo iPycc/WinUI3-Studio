@@ -1,0 +1,38 @@
+{
+  "id": "AccessibilityScreenReader",
+  "title": "Screen Reader",
+  "groupId": "AccessibilityItem",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "Narrator",
+    "AutomationProperties",
+    "assistive technology",
+    "accessibility"
+  ],
+  "docs": [
+    {
+      "title": "Accessibility overview",
+      "uri": "https://learn.microsoft.com/windows/apps/design/accessibility/accessibility-overview"
+    },
+    {
+      "title": "Expose basic accessibility information",
+      "uri": "https://learn.microsoft.com/windows/apps/design/accessibility/basic-accessibility-information"
+    },
+    {
+      "title": "Landmarks and Headings",
+      "uri": "https://learn.microsoft.com/windows/apps/design/accessibility/landmarks-and-headings"
+    },
+    {
+      "title": "Accessible text requirements",
+      "uri": "https://learn.microsoft.com/windows/apps/design/accessibility/accessible-text-requirements"
+    },
+    {
+      "title": "Complete guide to Narrator",
+      "uri": "https://support.microsoft.com/windows/complete-guide-to-narrator-e4397a0d-ef4f-b386-d8ae-c172f109bdb1"
+    }
+  ],
+  "related": [],
+  "fidelity": "native-api",
+  "zhTitle": "屏幕阅读器支持"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "XamlStyles",
+  "title": "Style",
+  "groupId": "FundamentalsItem",
+  "isNew": true,
+  "isUpdated": false,
+  "tags": [
+    "Setter",
+    "BasedOn",
+    "implicit style",
+    "default style"
+  ],
+  "docs": [
+    {
+      "title": "Style - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.style"
+    },
+    {
+      "title": "XAML styles",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/platform/xaml/xaml-styles"
+    }
+  ],
+  "related": [
+    "XamlResources",
+    "Templates",
+    "Binding"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "样式复用"
+}

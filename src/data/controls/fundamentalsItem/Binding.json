@@ -1,0 +1,45 @@
+{
+  "id": "Binding",
+  "title": "Binding",
+  "groupId": "FundamentalsItem",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "x:Bind",
+    "data binding",
+    "INotifyPropertyChanged",
+    "ObservableCollection",
+    "TwoWay",
+    "OneWay",
+    "DataContext"
+  ],
+  "docs": [
+    {
+      "title": "Data binding",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/data-binding"
+    },
+    {
+      "title": "{x:Bind} markup extension",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/platform/xaml/x-bind-markup-extension"
+    },
+    {
+      "title": "{Binding} markup extension",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/platform/xaml/binding-markup-extension"
+    },
+    {
+      "title": "Binding - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.binding"
+    },
+    {
+      "title": "IValueConverter Interface - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.ivalueconverter"
+    }
+  ],
+  "related": [
+    "XamlResources",
+    "XamlStyles",
+    "Templates"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "数据绑定 x:Bind"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "StoragePickers",
+  "title": "Storage pickers",
+  "groupId": "System",
+  "isNew": false,
+  "isUpdated": true,
+  "tags": [
+    "file picker",
+    "FileOpenPicker",
+    "FileSavePicker",
+    "FolderPicker",
+    "file dialog"
+  ],
+  "docs": [
+    {
+      "title": "FileOpenPicker - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.windows.storage.pickers.fileopenpicker"
+    },
+    {
+      "title": "FileSavePicker - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.windows.storage.pickers.filesavepicker"
+    },
+    {
+      "title": "FolderPicker - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.windows.storage.pickers.folderpicker"
+    },
+    {
+      "title": "Open files and folders with pickers",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/files/using-file-folder-pickers"
+    },
+    {
+      "title": "Save a file with a picker",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/files/pickers-save-file"
+    }
+  ],
+  "related": [
+    "Clipboard"
+  ],
+  "fidelity": "native-api",
+  "zhTitle": "文件选择器"
+}

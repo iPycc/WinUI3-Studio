@@ -1,0 +1,25 @@
+{
+  "id": "CustomXamlConditionals",
+  "title": "XAML Conditions",
+  "groupId": "FundamentalsItem",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "IXamlCondition",
+    "conditional XAML",
+    "markup extension"
+  ],
+  "docs": [
+    {
+      "title": "IXamlCondition - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.markup.ixamlcondition"
+    },
+    {
+      "title": "Create custom XAML conditions",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/testing/conditional-xaml#create-custom-conditions"
+    }
+  ],
+  "related": [],
+  "fidelity": "web-sim",
+  "zhTitle": "条件 XAML 版本"
+}

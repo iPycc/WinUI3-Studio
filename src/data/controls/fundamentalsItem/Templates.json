@@ -1,0 +1,39 @@
+{
+  "id": "Templates",
+  "title": "Templates",
+  "groupId": "FundamentalsItem",
+  "isNew": true,
+  "isUpdated": false,
+  "tags": [
+    "ControlTemplate",
+    "DataTemplate",
+    "ItemTemplate",
+    "DataTemplateSelector",
+    "DataTemplateElementFactory"
+  ],
+  "docs": [
+    {
+      "title": "XAML Control Templates",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/platform/xaml/xaml-control-templates"
+    },
+    {
+      "title": "ControlTemplate - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.controltemplate"
+    },
+    {
+      "title": "DataTemplate - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.datatemplate"
+    },
+    {
+      "title": "ItemsPanelTemplate - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.itemspaneltemplate"
+    }
+  ],
+  "related": [
+    "Binding",
+    "XamlStyles",
+    "CustomUserControls"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "控件模板"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "AccessibilityKeyboard",
+  "title": "Keyboard Navigation",
+  "groupId": "AccessibilityItem",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "keyboard",
+    "tab navigation",
+    "access keys",
+    "focus",
+    "accessibility"
+  ],
+  "docs": [
+    {
+      "title": "Accessibility overview",
+      "uri": "https://learn.microsoft.com/windows/apps/design/accessibility/accessibility-overview"
+    },
+    {
+      "title": "Keyboard accessibility",
+      "uri": "https://learn.microsoft.com/windows/apps/design/accessibility/keyboard-accessibility"
+    },
+    {
+      "title": "Keyboard interactions",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/input/keyboard-interactions"
+    },
+    {
+      "title": "Access keys",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/input/access-keys"
+    },
+    {
+      "title": "Keyboard accelerators",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/input/keyboard-accelerators"
+    },
+    {
+      "title": "Focus navigation for keyboard, gamepad, remote control, and accessibility tools",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/input/focus-navigation"
+    },
+    {
+      "title": "Automation Properties - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.automation.automationproperties"
+    }
+  ],
+  "related": [],
+  "fidelity": "web-sim",
+  "zhTitle": "键盘焦点与快捷键"
+}
