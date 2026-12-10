@@ -1,0 +1,43 @@
+{
+  "id": "TableView",
+  "title": "TableView",
+  "groupId": "Collections",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "table",
+    "tabular data",
+    "data grid",
+    "enterprise",
+    "editing",
+    "sorting",
+    "filtering",
+    "grouping",
+    "hierarchy",
+    "tree",
+    "context menu",
+    "live data",
+    "virtualization"
+  ],
+  "docs": [
+    {
+      "title": "TableView - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.tabular.tableview"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/table-view"
+    },
+    {
+      "title": "TableView specification",
+      "uri": "https://github.com/microsoft/microsoft-ui-xaml/blob/main/docs/api-specs/TableView/TableView-spec.md"
+    }
+  ],
+  "related": [
+    "ItemsView",
+    "ItemsRepeater",
+    "ListView"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "数据表格"
+}

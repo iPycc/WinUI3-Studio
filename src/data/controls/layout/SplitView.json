@@ -1,0 +1,31 @@
+{
+  "id": "SplitView",
+  "title": "SplitView",
+  "groupId": "Layout",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "pane",
+    "hamburger",
+    "navigation pane"
+  ],
+  "docs": [
+    {
+      "title": "SplitView - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.splitview"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/split-view"
+    }
+  ],
+  "related": [
+    "StackPanel",
+    "ListView",
+    "GridView",
+    "Grid",
+    "RelativePanel"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "分栏视图"
+}

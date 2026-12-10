@@ -1,0 +1,35 @@
+{
+  "id": "ItemsView",
+  "title": "ItemsView",
+  "groupId": "Collections",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "collection",
+    "items source",
+    "layout"
+  ],
+  "docs": [
+    {
+      "title": "ItemsView - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.itemsview"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/itemsview"
+    },
+    {
+      "title": "CollectionViewSource - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.Data.CollectionViewSource"
+    }
+  ],
+  "related": [
+    "AnnotatedScrollBar",
+    "ItemsRepeater",
+    "ListView",
+    "GridView",
+    "ScrollView"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "现代集合视图"
+}

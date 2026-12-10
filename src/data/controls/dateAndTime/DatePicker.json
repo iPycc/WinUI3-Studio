@@ -1,0 +1,27 @@
+{
+  "id": "DatePicker",
+  "title": "DatePicker",
+  "groupId": "DateAndTime",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "date selection"
+  ],
+  "docs": [
+    {
+      "title": "DatePicker - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.datepicker"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/date-picker"
+    }
+  ],
+  "related": [
+    "CalendarDatePicker",
+    "CalendarView",
+    "TimePicker"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "日期选择器"
+}

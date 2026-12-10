@@ -1,0 +1,31 @@
+{
+  "id": "Border",
+  "title": "Border",
+  "groupId": "Layout",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "outline",
+    "frame",
+    "background"
+  ],
+  "docs": [
+    {
+      "title": "Border - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.border"
+    },
+    {
+      "title": "Borders and rectangles",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/shapes#rectangle"
+    }
+  ],
+  "related": [
+    "Canvas",
+    "Grid",
+    "StackPanel",
+    "VariableSizedWrapGrid",
+    "RelativePanel"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "边框容器"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "CalendarView",
+  "title": "CalendarView",
+  "groupId": "DateAndTime",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "date",
+    "month view"
+  ],
+  "docs": [
+    {
+      "title": "CalendarView - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.calendarview"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/calendar-view"
+    }
+  ],
+  "related": [
+    "CalendarDatePicker",
+    "DatePicker",
+    "TimePicker"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "日历视图"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "PullToRefresh",
+  "title": "PullToRefresh",
+  "groupId": "Collections",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "pull to refresh",
+    "RefreshContainer",
+    "RefreshVisualizer"
+  ],
+  "docs": [
+    {
+      "title": "RefreshContainer - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.Controls.RefreshContainer"
+    },
+    {
+      "title": "RefreshVisualizer - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.Controls.RefreshVisualizer"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/pull-to-refresh"
+    }
+  ],
+  "related": [
+    "ScrollView",
+    "ScrollViewer",
+    "ListView"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "下拉刷新容器"
+}

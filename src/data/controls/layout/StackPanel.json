@@ -1,0 +1,31 @@
+{
+  "id": "StackPanel",
+  "title": "StackPanel",
+  "groupId": "Layout",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "stack",
+    "vertical layout",
+    "horizontal layout"
+  ],
+  "docs": [
+    {
+      "title": "StackPanel - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.stackpanel"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/layout-panels"
+    }
+  ],
+  "related": [
+    "Border",
+    "Canvas",
+    "Grid",
+    "VariableSizedWrapGrid",
+    "RelativePanel"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "堆叠面板"
+}

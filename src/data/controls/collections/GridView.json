@@ -1,0 +1,29 @@
+{
+  "id": "GridView",
+  "title": "GridView",
+  "groupId": "Collections",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "tiles",
+    "collection grid"
+  ],
+  "docs": [
+    {
+      "title": "GridView - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.gridview"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/lists"
+    }
+  ],
+  "related": [
+    "ItemsView",
+    "ListView",
+    "FlipView",
+    "SemanticZoom"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "网格视图"
+}

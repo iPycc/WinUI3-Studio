@@ -1,0 +1,30 @@
+{
+  "id": "RelativePanel",
+  "title": "RelativePanel",
+  "groupId": "Layout",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "relative layout",
+    "positioning"
+  ],
+  "docs": [
+    {
+      "title": "RelativePanel - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.relativepanel"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/layout-panels"
+    }
+  ],
+  "related": [
+    "Grid",
+    "StackPanel",
+    "Border",
+    "Canvas",
+    "Viewbox"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "相对定位面板"
+}

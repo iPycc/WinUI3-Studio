@@ -1,0 +1,30 @@
+{
+  "id": "Canvas",
+  "title": "Canvas",
+  "groupId": "Layout",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "absolute position",
+    "coordinates"
+  ],
+  "docs": [
+    {
+      "title": "Canvas - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.canvas"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/layout-panels"
+    }
+  ],
+  "related": [
+    "Border",
+    "Grid",
+    "StackPanel",
+    "VariableSizedWrapGrid",
+    "RelativePanel"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "绝对画布"
+}

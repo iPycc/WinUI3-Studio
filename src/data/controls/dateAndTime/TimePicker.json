@@ -1,0 +1,27 @@
+{
+  "id": "TimePicker",
+  "title": "TimePicker",
+  "groupId": "DateAndTime",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "clock",
+    "time selection"
+  ],
+  "docs": [
+    {
+      "title": "TimePicker - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.timepicker"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/time-picker"
+    }
+  ],
+  "related": [
+    "DatePicker",
+    "CalendarView"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "时间选择器"
+}

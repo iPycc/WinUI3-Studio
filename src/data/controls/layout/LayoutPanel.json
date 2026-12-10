@@ -1,0 +1,28 @@
+{
+  "id": "LayoutPanel",
+  "title": "LayoutPanel",
+  "groupId": "Layout",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "layout panel",
+    "custom layout",
+    "non virtualizing layout",
+    "panel"
+  ],
+  "docs": [
+    {
+      "title": "LayoutPanel - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.layoutpanel"
+    },
+    {
+      "title": "Attached layouts",
+      "uri": "https://learn.microsoft.com/windows/apps/design/layout/attached-layouts#containers-and-context"
+    }
+  ],
+  "related": [
+    "ItemsRepeater"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "自定义布局面板"
+}

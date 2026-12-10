@@ -1,0 +1,51 @@
+{
+  "id": "ListView",
+  "title": "ListView",
+  "groupId": "Collections",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "list",
+    "selection",
+    "collection list"
+  ],
+  "docs": [
+    {
+      "title": "ListView - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.listview"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/listview-and-gridview"
+    },
+    {
+      "title": "Drag and Drop - Full Sample",
+      "uri": "https://github.com/microsoft/Windows-universal-samples/tree/master/Samples/XamlDragAndDrop"
+    },
+    {
+      "title": "CollectionViewSource - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.Data.CollectionViewSource"
+    },
+    {
+      "title": "Filtering collections and lists through user input",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/listview-filtering"
+    },
+    {
+      "title": "Inverted Lists",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/inverted-lists"
+    },
+    {
+      "title": "Inverted Lists - Full Sample",
+      "uri": "https://github.com/Microsoft/Windows-universal-samples/tree/master/Samples/XamlBottomUpList"
+    }
+  ],
+  "related": [
+    "ItemsView",
+    "GridView",
+    "StandardUICommand",
+    "FlipView",
+    "SemanticZoom"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "列表视图"
+}

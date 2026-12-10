@@ -1,0 +1,31 @@
+{
+  "id": "Viewbox",
+  "title": "Viewbox",
+  "groupId": "Layout",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "scale",
+    "stretch",
+    "zoom content"
+  ],
+  "docs": [
+    {
+      "title": "Viewbox - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.Viewbox"
+    },
+    {
+      "title": "Constrain a Viewbox to a scroll viewport",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/scroll-controls"
+    }
+  ],
+  "related": [
+    "ScrollViewer",
+    "Canvas",
+    "Grid",
+    "StackPanel",
+    "RelativePanel"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "自适应缩放框"
+}

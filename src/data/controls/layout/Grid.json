@@ -1,0 +1,34 @@
+{
+  "id": "Grid",
+  "title": "Grid",
+  "groupId": "Layout",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "rows",
+    "columns"
+  ],
+  "docs": [
+    {
+      "title": "Grid - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.grid"
+    },
+    {
+      "title": "Tutorial",
+      "uri": "https://learn.microsoft.com/windows/apps/design/layout/grid-tutorial"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/layout-panels#grid"
+    }
+  ],
+  "related": [
+    "Border",
+    "Canvas",
+    "StackPanel",
+    "VariableSizedWrapGrid",
+    "RelativePanel"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "网格布局"
+}

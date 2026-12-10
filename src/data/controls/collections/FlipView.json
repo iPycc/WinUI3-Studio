@@ -1,0 +1,29 @@
+{
+  "id": "FlipView",
+  "title": "FlipView",
+  "groupId": "Collections",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "carousel",
+    "slideshow",
+    "gallery"
+  ],
+  "docs": [
+    {
+      "title": "FlipView - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.flipview"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/flipview"
+    }
+  ],
+  "related": [
+    "GridView",
+    "ListView",
+    "SemanticZoom"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "翻页轮播视图"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "WrapPanel",
+  "title": "WrapPanel",
+  "groupId": "Layout",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "wrap",
+    "responsive layout",
+    "flow layout",
+    "spacing"
+  ],
+  "docs": [
+    {
+      "title": "WrapPanel - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.wrappanel?view=windows-app-sdk-2.0-experimental&preserve-view=true"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/layout-panels#wrappanel"
+    }
+  ],
+  "related": [
+    "StackPanel",
+    "VariableSizedWrapGrid",
+    "ItemsRepeater",
+    "GridView"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "流式换行面板"
+}

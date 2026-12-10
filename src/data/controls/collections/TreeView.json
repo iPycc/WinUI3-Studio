@@ -1,0 +1,29 @@
+{
+  "id": "TreeView",
+  "title": "TreeView",
+  "groupId": "Collections",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "tree",
+    "hierarchy",
+    "nodes",
+    "expandable list"
+  ],
+  "docs": [
+    {
+      "title": "TreeView - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.Controls.TreeView"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/tree-view"
+    }
+  ],
+  "related": [
+    "ListView",
+    "ItemsRepeater"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "树形视图"
+}

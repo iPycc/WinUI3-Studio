@@ -1,0 +1,28 @@
+{
+  "id": "Expander",
+  "title": "Expander",
+  "groupId": "Layout",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "collapse",
+    "accordion"
+  ],
+  "docs": [
+    {
+      "title": "Expander - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.expander"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/expander"
+    }
+  ],
+  "related": [
+    "Flyout",
+    "ItemsRepeater",
+    "SplitView"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "折叠展开器"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "VariableSizedWrapGrid",
+  "title": "VariableSizedWrapGrid",
+  "groupId": "Layout",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "wrap grid",
+    "tiles",
+    "spanning"
+  ],
+  "docs": [
+    {
+      "title": "VariableSizedWrapGrid - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.variablesizedwrapgrid"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/layout-panels"
+    }
+  ],
+  "related": [
+    "Border",
+    "Canvas",
+    "Grid",
+    "StackPanel",
+    "RelativePanel"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "可变尺寸网格"
+}

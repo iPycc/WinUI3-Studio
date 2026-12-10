@@ -1,0 +1,38 @@
+{
+  "id": "ItemsRepeater",
+  "title": "ItemsRepeater",
+  "groupId": "Collections",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "data layout",
+    "virtualization"
+  ],
+  "docs": [
+    {
+      "title": "ItemsRepeater - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.itemsrepeater"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/items-repeater"
+    },
+    {
+      "title": "StackLayout - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.stacklayout"
+    },
+    {
+      "title": "UniformGridLayout - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.uniformgridlayout"
+    }
+  ],
+  "related": [
+    "ItemsView",
+    "ScrollView",
+    "ScrollViewer",
+    "ListView",
+    "GridView"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "轻量项重复器"
+}
