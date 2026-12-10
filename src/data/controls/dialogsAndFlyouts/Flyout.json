@@ -1,0 +1,30 @@
+{
+  "id": "Flyout",
+  "title": "Flyout",
+  "groupId": "DialogsAndFlyouts",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "popup",
+    "contextual"
+  ],
+  "docs": [
+    {
+      "title": "Flyout - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.flyout"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/dialogs-and-flyouts/"
+    }
+  ],
+  "related": [
+    "TeachingTip",
+    "ContentDialog",
+    "MenuFlyout",
+    "Button",
+    "AppBarButton"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "轻量浮出层"
+}

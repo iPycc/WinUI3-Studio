@@ -1,0 +1,35 @@
+{
+  "id": "SwipeControl",
+  "title": "SwipeControl",
+  "groupId": "MenusAndToolbars",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "SwipeItem",
+    "gesture"
+  ],
+  "docs": [
+    {
+      "title": "SwipeControl - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.swipecontrol"
+    },
+    {
+      "title": "SwipeItems - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.swipeitems"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/swipe"
+    },
+    {
+      "title": "Gesture Actions",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/collection-commanding"
+    }
+  ],
+  "related": [
+    "GridView",
+    "ListView"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "滑动操作控件"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "InfoBar",
+  "title": "InfoBar",
+  "groupId": "StatusAndInfo",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "notification",
+    "status message",
+    "alert",
+    "banner"
+  ],
+  "docs": [
+    {
+      "title": "InfoBar - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.infobar"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/infobar"
+    }
+  ],
+  "related": [
+    "TeachingTip",
+    "ContentDialog"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "信息提示栏"
+}

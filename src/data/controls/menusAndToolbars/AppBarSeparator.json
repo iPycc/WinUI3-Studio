@@ -1,0 +1,27 @@
+{
+  "id": "AppBarSeparator",
+  "title": "AppBarSeparator",
+  "groupId": "MenusAndToolbars",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "divider"
+  ],
+  "docs": [
+    {
+      "title": "AppBarSeparator - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.appbarseparator"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/command-bar"
+    }
+  ],
+  "related": [
+    "AppBarButton",
+    "AppBarToggleButton",
+    "CommandBar"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "应用栏分隔线"
+}

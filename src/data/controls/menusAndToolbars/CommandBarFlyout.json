@@ -1,0 +1,32 @@
+{
+  "id": "CommandBarFlyout",
+  "title": "CommandBarFlyout",
+  "groupId": "MenusAndToolbars",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "context menu",
+    "toolbar flyout",
+    "commands"
+  ],
+  "docs": [
+    {
+      "title": "CommandBarFlyout - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.commandbarflyout"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/command-bar-flyout"
+    }
+  ],
+  "related": [
+    "CommandBar",
+    "MenuFlyout",
+    "RichEditBox",
+    "TextBox",
+    "StandardUICommand",
+    "XamlUICommand"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "浮动命令栏"
+}

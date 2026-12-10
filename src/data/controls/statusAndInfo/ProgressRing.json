@@ -1,0 +1,27 @@
+{
+  "id": "ProgressRing",
+  "title": "ProgressRing",
+  "groupId": "StatusAndInfo",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "loading",
+    "spinner",
+    "busy"
+  ],
+  "docs": [
+    {
+      "title": "ProgressRing - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.progressring"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/progress-controls"
+    }
+  ],
+  "related": [
+    "ProgressBar"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "进度环"
+}

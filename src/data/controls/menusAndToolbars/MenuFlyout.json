@@ -1,0 +1,59 @@
+{
+  "id": "MenuFlyout",
+  "title": "MenuFlyout",
+  "groupId": "MenusAndToolbars",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "context menu",
+    "right click menu",
+    "MenuFlyoutItem",
+    "dropdown menu"
+  ],
+  "docs": [
+    {
+      "title": "MenuFlyout - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.menuflyout"
+    },
+    {
+      "title": "MenuFlyoutItem - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.menuflyoutitem"
+    },
+    {
+      "title": "MenuFlyoutSubItem - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.menuflyoutsubitem"
+    },
+    {
+      "title": "MenuFlyoutSeparator - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.menuflyoutseparator"
+    },
+    {
+      "title": "ToggleMenuFlyoutItem - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.togglemenuflyoutitem"
+    },
+    {
+      "title": "RadioMenuFlyoutItem - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.radiomenuflyoutitem"
+    },
+    {
+      "title": "SplitMenuFlyoutItem - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.splitmenuflyoutitem"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/menus"
+    },
+    {
+      "title": "Add a split menu item",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/menus#add-a-split-menu-item"
+    }
+  ],
+  "related": [
+    "Flyout",
+    "ContentDialog",
+    "Button",
+    "AppBarButton"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "上下文菜单"
+}

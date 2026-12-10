@@ -1,0 +1,27 @@
+{
+  "id": "ProgressBar",
+  "title": "ProgressBar",
+  "groupId": "StatusAndInfo",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "loading",
+    "determinate",
+    "indeterminate"
+  ],
+  "docs": [
+    {
+      "title": "ProgressBar - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.Controls.ProgressBar"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/progress-controls"
+    }
+  ],
+  "related": [
+    "ProgressRing"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "进度条"
+}

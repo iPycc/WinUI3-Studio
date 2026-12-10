@@ -1,0 +1,26 @@
+{
+  "id": "Popup",
+  "title": "Popup",
+  "groupId": "DialogsAndFlyouts",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "overlay",
+    "temporary content"
+  ],
+  "docs": [
+    {
+      "title": "Popup - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.primitives.popup"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/dialogs-and-flyouts/popup"
+    }
+  ],
+  "related": [
+    "ContentDialog"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "弹出层"
+}

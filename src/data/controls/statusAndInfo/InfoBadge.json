@@ -1,0 +1,28 @@
+{
+  "id": "InfoBadge",
+  "title": "InfoBadge",
+  "groupId": "StatusAndInfo",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "notification dot",
+    "count badge"
+  ],
+  "docs": [
+    {
+      "title": "InfoBadge - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.infobadge"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/info-badge"
+    }
+  ],
+  "related": [
+    "InfoBar",
+    "TeachingTip",
+    "BadgeNotificationManager"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "信息徽章"
+}

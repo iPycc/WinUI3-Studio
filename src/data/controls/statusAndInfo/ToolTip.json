@@ -1,0 +1,28 @@
+{
+  "id": "ToolTip",
+  "title": "ToolTip",
+  "groupId": "StatusAndInfo",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "hint",
+    "hover text"
+  ],
+  "docs": [
+    {
+      "title": "ToolTip - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.tooltip"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/tooltips"
+    }
+  ],
+  "related": [
+    "TeachingTip",
+    "Flyout",
+    "ContentDialog"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "工具提示"
+}

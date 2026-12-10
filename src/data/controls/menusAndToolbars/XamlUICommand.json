@@ -1,0 +1,26 @@
+{
+  "id": "XamlUICommand",
+  "title": "XamlUICommand",
+  "groupId": "MenusAndToolbars",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [],
+  "docs": [
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/commanding#command-experiences-using-the-xamluicommand-class"
+    },
+    {
+      "title": "XamlUICommand - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.input.xamluicommand"
+    }
+  ],
+  "related": [
+    "StandardUICommand",
+    "AppBarButton",
+    "AppBarToggleButton",
+    "CommandBar"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "自定义 UI 命令"
+}

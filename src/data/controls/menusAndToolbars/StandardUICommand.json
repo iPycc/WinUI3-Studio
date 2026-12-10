@@ -1,0 +1,28 @@
+{
+  "id": "StandardUICommand",
+  "title": "StandardUICommand",
+  "groupId": "MenusAndToolbars",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "standard command"
+  ],
+  "docs": [
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/commanding#command-experiences-using-the-standarduicommand-class"
+    },
+    {
+      "title": "StandardUICommand - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.input.standarduicommand"
+    }
+  ],
+  "related": [
+    "XamlUICommand",
+    "AppBarButton",
+    "AppBarToggleButton",
+    "CommandBar"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "标准 UI 命令"
+}

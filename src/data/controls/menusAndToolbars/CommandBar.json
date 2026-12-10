@@ -1,0 +1,29 @@
+{
+  "id": "CommandBar",
+  "title": "CommandBar",
+  "groupId": "MenusAndToolbars",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "toolbar",
+    "commands",
+    "app bar"
+  ],
+  "docs": [
+    {
+      "title": "CommandBar - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.commandbar"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/command-bar"
+    }
+  ],
+  "related": [
+    "AppBarButton",
+    "AppBarToggleButton",
+    "AppBarSeparator"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "命令栏"
+}

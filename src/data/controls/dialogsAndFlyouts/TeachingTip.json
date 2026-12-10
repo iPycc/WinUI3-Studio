@@ -1,0 +1,28 @@
+{
+  "id": "TeachingTip",
+  "title": "TeachingTip",
+  "groupId": "DialogsAndFlyouts",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "callout",
+    "coachmark"
+  ],
+  "docs": [
+    {
+      "title": "TeachingTip - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.teachingtip"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/dialogs-and-flyouts/teaching-tip"
+    }
+  ],
+  "related": [
+    "ContentDialog",
+    "Flyout",
+    "ToolTip"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "教学引导提示"
+}

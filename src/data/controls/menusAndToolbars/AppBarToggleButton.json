@@ -1,0 +1,44 @@
+{
+  "id": "AppBarToggleButton",
+  "title": "AppBarToggleButton",
+  "groupId": "MenusAndToolbars",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "toolbar toggle",
+    "command toggle"
+  ],
+  "docs": [
+    {
+      "title": "AppBarToggleButton - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.appbartogglebutton"
+    },
+    {
+      "title": "SymbolIcon - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.symbolicon"
+    },
+    {
+      "title": "FontIcon - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.fonticon"
+    },
+    {
+      "title": "BitmapIcon - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.bitmapicon"
+    },
+    {
+      "title": "PathIcon - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.pathicon"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/command-bar"
+    }
+  ],
+  "related": [
+    "AppBarButton",
+    "AppBarSeparator",
+    "CommandBar"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "应用栏切换按钮"
+}

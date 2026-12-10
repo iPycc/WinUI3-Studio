@@ -1,0 +1,29 @@
+{
+  "id": "MenuBar",
+  "title": "MenuBar",
+  "groupId": "MenusAndToolbars",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "MenuBarItem",
+    "application menu"
+  ],
+  "docs": [
+    {
+      "title": "MenuBar - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.Controls.MenuBar"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/menus"
+    }
+  ],
+  "related": [
+    "CommandBar",
+    "MenuFlyout",
+    "StandardUICommand",
+    "XamlUICommand"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "顶部菜单栏"
+}
