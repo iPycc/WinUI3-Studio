@@ -1,0 +1,32 @@
+{
+  "id": "DropDownButton",
+  "title": "DropDownButton",
+  "groupId": "BasicInput",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "flyout button",
+    "menu button"
+  ],
+  "docs": [
+    {
+      "title": "DropDownButton - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.dropdownbutton"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/buttons"
+    }
+  ],
+  "related": [
+    "SplitButton",
+    "ToggleSplitButton",
+    "ToggleButton",
+    "RepeatButton",
+    "HyperlinkButton",
+    "AppBarButton",
+    "CommandBar"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "下拉按钮"
+}

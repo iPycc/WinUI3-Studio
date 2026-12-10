@@ -1,0 +1,30 @@
+{
+  "id": "Button",
+  "title": "Button",
+  "groupId": "BasicInput",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "click",
+    "push button",
+    "command"
+  ],
+  "docs": [
+    {
+      "title": "Button - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.button"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/buttons"
+    }
+  ],
+  "related": [
+    "ToggleButton",
+    "RepeatButton",
+    "HyperlinkButton",
+    "AppBarButton"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "按钮"
+}

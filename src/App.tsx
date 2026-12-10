@@ -2,9 +2,9 @@ import React, { useState } from 'react';
 import { CapsuleNav } from './components/CapsuleNav';
 import { ThemeProvider } from './context/ThemeContext';
 import type { AppView, ControlGroup } from './types/winui';
+import controlsData from './data/controls';
 
-
-const groups: ControlGroup[] = [];
+const groups: ControlGroup[] = controlsData as ControlGroup[];
 function StudioShell() {
   const [view, setView] = useState<AppView>('home');
   const [selectedId, setSelectedId] = useState('Button');

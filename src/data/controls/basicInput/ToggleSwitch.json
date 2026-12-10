@@ -1,0 +1,28 @@
+{
+  "id": "ToggleSwitch",
+  "title": "ToggleSwitch",
+  "groupId": "BasicInput",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "on off"
+  ],
+  "docs": [
+    {
+      "title": "ToggleSwitch - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.toggleswitch"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/toggles"
+    }
+  ],
+  "related": [
+    "ToggleButton",
+    "RadioButton",
+    "CheckBox",
+    "AppBarToggleButton"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "切换开关"
+}

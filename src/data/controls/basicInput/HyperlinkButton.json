@@ -1,0 +1,29 @@
+{
+  "id": "HyperlinkButton",
+  "title": "HyperlinkButton",
+  "groupId": "BasicInput",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "URL",
+    "navigate"
+  ],
+  "docs": [
+    {
+      "title": "HyperlinkButton - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.hyperlinkbutton"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/hyperlinks"
+    }
+  ],
+  "related": [
+    "Button",
+    "ToggleButton",
+    "RepeatButton",
+    "AppBarButton"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "超链接按钮"
+}

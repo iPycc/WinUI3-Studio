@@ -1,0 +1,29 @@
+{
+  "id": "CheckBox",
+  "title": "CheckBox",
+  "groupId": "BasicInput",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "tick",
+    "three state",
+    "checkmark"
+  ],
+  "docs": [
+    {
+      "title": "CheckBox - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.checkbox"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/checkbox"
+    }
+  ],
+  "related": [
+    "RadioButton",
+    "ToggleSwitch",
+    "ToggleButton"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "复选框"
+}

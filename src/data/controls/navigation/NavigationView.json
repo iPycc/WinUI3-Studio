@@ -1,0 +1,28 @@
+{
+  "id": "NavigationView",
+  "title": "NavigationView",
+  "groupId": "Navigation",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "hamburger menu",
+    "side nav",
+    "nav pane"
+  ],
+  "docs": [
+    {
+      "title": "NavigationView - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.Controls.NavigationView"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/navigationview"
+    }
+  ],
+  "related": [
+    "SplitView",
+    "Pivot"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "导航视图"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "ColorPicker",
+  "title": "ColorPicker",
+  "groupId": "BasicInput",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "color spectrum",
+    "color wheel",
+    "RGB",
+    "hex"
+  ],
+  "docs": [
+    {
+      "title": "ColorPicker - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.Controls.ColorPicker"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/color-picker"
+    }
+  ],
+  "related": [
+    "ComboBox"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "颜色选择器"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "ToggleSplitButton",
+  "title": "ToggleSplitButton",
+  "groupId": "BasicInput",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "toggle split",
+    "dropdown toggle"
+  ],
+  "docs": [
+    {
+      "title": "ToggleSplitButton - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.togglesplitbutton"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/buttons"
+    }
+  ],
+  "related": [
+    "SplitButton",
+    "DropDownButton",
+    "Button",
+    "ToggleButton",
+    "ToggleSwitch",
+    "CheckBox"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "切换拆分按钮"
+}

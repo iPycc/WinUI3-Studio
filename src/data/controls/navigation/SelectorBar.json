@@ -1,0 +1,32 @@
+{
+  "id": "SelectorBar",
+  "title": "SelectorBar",
+  "groupId": "Navigation",
+  "isNew": true,
+  "isUpdated": false,
+  "tags": [
+    "segmented",
+    "tabs"
+  ],
+  "docs": [
+    {
+      "title": "SelectorBar - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.selectorbar"
+    },
+    {
+      "title": "SelectorBarItem - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.selectorbaritem"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/selector-bar"
+    }
+  ],
+  "related": [
+    "NavigationView",
+    "PipsPager",
+    "Pivot"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "选择器栏"
+}

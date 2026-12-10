@@ -1,0 +1,31 @@
+{
+  "id": "RichTextBlock",
+  "title": "RichTextBlock",
+  "groupId": "Text",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "rich text",
+    "formatted text",
+    "inline content"
+  ],
+  "docs": [
+    {
+      "title": "RichTextBlock - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/text-controls"
+    }
+  ],
+  "related": [
+    "NumberBox",
+    "TextBlock",
+    "TextBox",
+    "PasswordBox",
+    "RichEditBox"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "富文本块"
+}

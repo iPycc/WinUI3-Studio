@@ -1,0 +1,27 @@
+{
+  "id": "RatingControl",
+  "title": "RatingControl",
+  "groupId": "BasicInput",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "stars",
+    "review"
+  ],
+  "docs": [
+    {
+      "title": "RatingControl - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.Controls.RatingControl"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/rating"
+    }
+  ],
+  "related": [
+    "Slider",
+    "ComboBox"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "评分控件"
+}

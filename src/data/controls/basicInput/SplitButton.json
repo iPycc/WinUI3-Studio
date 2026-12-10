@@ -1,0 +1,30 @@
+{
+  "id": "SplitButton",
+  "title": "SplitButton",
+  "groupId": "BasicInput",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "split",
+    "dropdown button"
+  ],
+  "docs": [
+    {
+      "title": "SplitButton - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.splitbutton"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/buttons#create-a-split-button"
+    }
+  ],
+  "related": [
+    "Button",
+    "DropDownButton",
+    "ToggleSplitButton",
+    "AppBarButton",
+    "CommandBar"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "拆分按钮"
+}

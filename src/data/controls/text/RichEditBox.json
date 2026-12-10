@@ -1,0 +1,31 @@
+{
+  "id": "RichEditBox",
+  "title": "RichEditBox",
+  "groupId": "Text",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "rich text editor",
+    "RTF",
+    "formatted text",
+    "editor"
+  ],
+  "docs": [
+    {
+      "title": "RichEditBox - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richeditbox"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/text-controls"
+    }
+  ],
+  "related": [
+    "NumberBox",
+    "TextBox",
+    "RichTextBlock",
+    "TextBlock"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "富文本编辑框"
+}

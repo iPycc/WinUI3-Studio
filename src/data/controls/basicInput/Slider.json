@@ -1,0 +1,28 @@
+{
+  "id": "Slider",
+  "title": "Slider",
+  "groupId": "BasicInput",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "range",
+    "track",
+    "Thumb"
+  ],
+  "docs": [
+    {
+      "title": "Slider - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.slider"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/slider"
+    }
+  ],
+  "related": [
+    "ComboBox",
+    "RatingControl"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "滑块"
+}

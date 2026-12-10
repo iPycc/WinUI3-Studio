@@ -1,0 +1,28 @@
+{
+  "id": "BreadcrumbBar",
+  "title": "BreadcrumbBar",
+  "groupId": "Navigation",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "navigation trail",
+    "path"
+  ],
+  "docs": [
+    {
+      "title": "BreadcrumbBar - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.breadcrumbbar"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/breadcrumbbar"
+    }
+  ],
+  "related": [
+    "NavigationView",
+    "Pivot",
+    "TabView"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "面包屑导航"
+}

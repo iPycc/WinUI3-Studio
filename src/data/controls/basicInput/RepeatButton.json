@@ -1,0 +1,28 @@
+{
+  "id": "RepeatButton",
+  "title": "RepeatButton",
+  "groupId": "BasicInput",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "hold button"
+  ],
+  "docs": [
+    {
+      "title": "RepeatButton - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.primitives.repeatbutton"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/buttons"
+    }
+  ],
+  "related": [
+    "Button",
+    "ToggleButton",
+    "HyperlinkButton",
+    "AppBarButton"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "长按重复按钮"
+}

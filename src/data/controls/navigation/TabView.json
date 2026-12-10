@@ -1,0 +1,33 @@
+{
+  "id": "TabView",
+  "title": "TabView",
+  "groupId": "Navigation",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "tabs",
+    "tabbed",
+    "tab control"
+  ],
+  "docs": [
+    {
+      "title": "TabView - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.tabview"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/tab-view"
+    },
+    {
+      "title": "Manage app windows",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/manage-app-windows"
+    }
+  ],
+  "related": [
+    "Pivot",
+    "NavigationView",
+    "ListView"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "标签页视图"
+}

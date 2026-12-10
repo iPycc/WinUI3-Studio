@@ -1,0 +1,30 @@
+{
+  "id": "NumberBox",
+  "title": "NumberBox",
+  "groupId": "Text",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "numeric input",
+    "spinner",
+    "calculator"
+  ],
+  "docs": [
+    {
+      "title": "NumberBox - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.numberbox"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/number-box"
+    }
+  ],
+  "related": [
+    "TextBox",
+    "TextBlock",
+    "RichTextBlock",
+    "RichEditBox"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "数字输入框"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "TextBox",
+  "title": "TextBox",
+  "groupId": "Text",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "text input",
+    "input field",
+    "text field"
+  ],
+  "docs": [
+    {
+      "title": "TextBox - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.textbox"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/text-controls"
+    }
+  ],
+  "related": [
+    "NumberBox",
+    "TextBlock",
+    "RichTextBlock",
+    "PasswordBox",
+    "RichEditBox",
+    "AutoSuggestBox"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "文本框"
+}

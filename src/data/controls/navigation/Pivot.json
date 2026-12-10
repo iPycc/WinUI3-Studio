@@ -1,0 +1,26 @@
+{
+  "id": "Pivot",
+  "title": "Pivot",
+  "groupId": "Navigation",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "tabs",
+    "tabbed view"
+  ],
+  "docs": [
+    {
+      "title": "Pivot - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.pivot"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/pivot"
+    }
+  ],
+  "related": [
+    "SelectorBar"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "枢轴标签"
+}

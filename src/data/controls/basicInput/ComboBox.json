@@ -1,0 +1,35 @@
+{
+  "id": "ComboBox",
+  "title": "ComboBox",
+  "groupId": "BasicInput",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "dropdown",
+    "select",
+    "picker"
+  ],
+  "docs": [
+    {
+      "title": "ComboBox - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.combobox"
+    },
+    {
+      "title": "ComboBoxItem - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.comboboxitem"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/combo-box"
+    }
+  ],
+  "related": [
+    "RadioButton",
+    "CheckBox",
+    "ListView",
+    "AutoSuggestBox",
+    "RatingControl"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "下拉组合框"
+}

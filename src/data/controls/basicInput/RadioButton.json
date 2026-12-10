@@ -1,0 +1,33 @@
+{
+  "id": "RadioButton",
+  "title": "RadioButton",
+  "groupId": "BasicInput",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "RadioButtons",
+    "single selection",
+    "option"
+  ],
+  "docs": [
+    {
+      "title": "RadioButton - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.radiobutton"
+    },
+    {
+      "title": "RadioButtons - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.radiobuttons"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/radio-button"
+    }
+  ],
+  "related": [
+    "CheckBox",
+    "ToggleSwitch",
+    "ToggleButton"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "单选按钮"
+}

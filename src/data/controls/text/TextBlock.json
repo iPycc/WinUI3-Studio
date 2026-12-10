@@ -1,0 +1,30 @@
+{
+  "id": "TextBlock",
+  "title": "TextBlock",
+  "groupId": "Text",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "label",
+    "display text"
+  ],
+  "docs": [
+    {
+      "title": "TextBlock - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.textblock"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/text-controls"
+    }
+  ],
+  "related": [
+    "NumberBox",
+    "TextBox",
+    "RichTextBlock",
+    "PasswordBox",
+    "RichEditBox"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "文本块"
+}

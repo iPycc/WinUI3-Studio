@@ -1,0 +1,29 @@
+{
+  "id": "AutoSuggestBox",
+  "title": "AutoSuggestBox",
+  "groupId": "Text",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "search box",
+    "autocomplete",
+    "suggestions",
+    "typeahead"
+  ],
+  "docs": [
+    {
+      "title": "AutoSuggestBox - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.autosuggestbox"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/auto-suggest-box"
+    }
+  ],
+  "related": [
+    "ComboBox",
+    "TextBox"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "自动建议框"
+}
