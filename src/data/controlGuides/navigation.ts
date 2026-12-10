@@ -1,0 +1,25 @@
+import type { GuideGroup } from './types';
+
+export const navigationGuides = {
+  BreadcrumbBar: ['告诉用户当前所在的层级，并允许跳回上级。', '将从根到当前节点的路径放入 ItemsSource，通过 ItemClicked 的索引定位目标。', '路径变化后同步更新面包屑和主内容。'],
+  NavigationView: ['在多个顶级页面之间切换，例如主页、文件、设置。', '配置 MenuItems、PaneDisplayMode 与 SelectedItem，处理 ItemInvoked 或 SelectionChanged 并切换 Frame 或内容区。', '导航区的选中状态要和页面保持同步。处理默认页、返回和设置入口。'],
+  Pivot: ['在一组并列内容视图间切换。', '添加 PivotItem，设置各项 Header 和 Content，并用 SelectedIndex 同步外部状态。', '新界面可根据需求考虑 SelectorBar；支持关闭和新增的文档标签用 TabView。'],
+  SelectorBar: ['使用简洁的互斥选项切换同一区域的内容。', '添加 SelectorBarItem，处理 SelectionChanged，根据 SelectedItem 更新内容。', '控件负责选择，应用负责内容切换。确保数据变化后当前项依然有效。'],
+  TabView: ['管理可新增、关闭和切换的文档或浏览器式标签页。', '创建 TabViewItem，处理 AddTabButtonClick、TabCloseRequested，绑定当前 SelectedItem。', '关闭未保存的标签前需要处理编辑状态，并为关闭后选择合理的邻近项。'],
+  AppBarButton: ['在 CommandBar 中放置保存、分享等命令。', '设置 Label 与 Icon，通过 Command 或 Click 执行动作。', '图标帮助快速识别，文字帮助理解命令和溢出菜单。'],
+  AppBarSeparator: ['把命令栏中的相关操作分为若干组。', '在 CommandBar.PrimaryCommands 中把 AppBarSeparator 放在两组命令之间。', '分隔符仅用于分组，避免放在开头和结尾。'],
+  AppBarToggleButton: ['让命令栏中的格式或视图选项保持选中。', '配置 Icon、Label、IsChecked，通过双向绑定或 Checked/Unchecked 驱动状态。', '键盘或其他入口更新状态时，工具栏也要保持同步。'],
+  CommandBar: ['在页面顶部或底部集中显示常用命令。', '把高频动作放 PrimaryCommands，其余放 SecondaryCommands。配置动态溢出策略。', '保证常用动作在窄屏下仍易找到。'],
+  CommandBarFlyout: ['在选中文本或对象附近显示上下文命令栏。', '配置 PrimaryCommands、SecondaryCommands，再挂到元素的 ContextFlyout。', '命令应针对当前对象。鼠标、触控和键盘打开时要有一致的操作。'],
+  MenuBar: ['桌面窗口需要文件、编辑、视图等固定菜单。', '用 MenuBarItem 建一级菜单，在其中加入 MenuFlyoutItem 等条目。', '有对应快捷键时配置 KeyboardAccelerators 并统一命令。'],
+  MenuFlyout: ['以弹出菜单展示上下文命令或少量操作。', '挂到 Flyout 或 ContextFlyout，使用 MenuFlyoutItem、ToggleMenuFlyoutItem 和分隔符。', '菜单里的动作应该针对当前目标。需要嵌入自定义布局时用 Flyout。'],
+  SwipeControl: ['允许触屏用户横向滑动列表项，露出删除或归档等操作。', '设置 LeftItems 或 RightItems，添加 SwipeItem 并处理 Invoked。', '为鼠标与键盘提供等价操作。可能造成数据丢失的动作应便于撤销。'],
+  StandardUICommand: ['复用剪切、复制、删除等标准命令的标签、图标和手势。', '设置 Kind，把命令绑定到控件并处理 ExecuteRequested 和 CanExecuteRequested。', '标准类型提供元数据。具体业务执行仍由应用接线。'],
+  XamlUICommand: ['在按钮、菜单和快捷键之间共享同一个自定义命令。', '设置 Label、IconSource 和 KeyboardAccelerators，并实现执行与可用性判断。', '业务状态变化后通知 CanExecute 重新计算，所有入口会使用同一套规则。'],
+  AnnotatedScrollBar: ['在长列表的滚动标尺上显示章节或字母索引。', '把控件连接到相应 ScrollView，配置 Labels 并同步偏移。', '列表项目高度变化后要刷新索引位置。标签还需要有易识别的文本。'],
+  PipsPager: ['用一排圆点表示图片或小型轮播的当前位置。', '设置 NumberOfPages 和 SelectedPageIndex，处理 SelectedIndexChanged。', '适合数量有限的页面。大量页码需要可读的编号导航。'],
+  PagerControl: ['给分页列表或表格提供上一页、下一页等导航。', '将页数与当前页状态连接到所用分页实现，切换后加载结果。', '项目示例演示分页交互。后端通常用一基页码，控件索引可能从零开始，要统一转换。'],
+  ScrollView: ['在窗口空间有限时为大内容提供滚动或缩放。', '设置内容和滚动方向，按需开启 ZoomMode，并用 ScrollTo 等 API 控制位置。', '确认放置它的父布局为滚动方向提供有限尺寸，否则内容可能直接被撑开。'],
+  ScrollViewer: ['给一块内容增加水平或垂直滚动。', '设置 HorizontalScrollMode、VerticalScrollMode 和滚动条可见性，通过 ChangeView 定位。', 'ListView 自带滚动，外层再加同方向滚动容器可能影响测量和虚拟化。'],
+  SemanticZoom: ['让用户在详细列表和分组索引间切换。', '分别提供 ZoomedInView 与 ZoomedOutView，并确保两个视图对应同一分组。', '为小窗口或键盘用户保留明确的切换入口。'],
+} satisfies GuideGroup;

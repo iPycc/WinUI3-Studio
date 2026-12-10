@@ -3,7 +3,7 @@ import { CapsuleNav } from './components/CapsuleNav';
 import { ThemeProvider } from './context/ThemeContext';
 import type { AppView, ControlGroup } from './types/winui';
 import controlsData from './data/controls';
-
+import { ControlPreview } from './components/gallery/ControlPreview';
 const groups: ControlGroup[] = controlsData as ControlGroup[];
 function StudioShell() {
   const [view, setView] = useState<AppView>('home');
@@ -23,7 +23,7 @@ function StudioShell() {
         </nav>
         <section className="flex-1 min-w-0">
           {selected && <h2 className="text-xl mb-4">{selected.title}</h2>}
-          {selected && <p>{selected.zhTitle}</p>}
+          {selected && <ControlPreview controlId={selected.id} title={selected.title} />}
         </section>
       </div>
     </main>
