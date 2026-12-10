@@ -1,0 +1,198 @@
+@layer components {
+/* WinUI 3–inspired Button with ControlElevationBorderBrush */
+.win-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: var(--ctrl-h);
+  padding: 0 var(--ctrl-px);
+  font-family: var(--font-ui);
+  font-size: var(--ctrl-font);
+  font-weight: 400;
+  color: var(--text-primary);
+  background: var(--bg-control);
+  border: 1px solid var(--stroke-control);
+  border-top-color: var(--stroke-control-top);
+  border-bottom-color: var(--stroke-control-bottom);
+  border-radius: var(--ctrl-radius);
+  cursor: pointer;
+  transition: background 80ms ease, border-color 80ms ease, transform 60ms ease, opacity 120ms ease;
+  user-select: none;
+  white-space: nowrap;
+}
+.win-btn:hover {
+  background: var(--bg-control-hover);
+}
+.win-btn:active {
+  background: var(--bg-control-pressed);
+  color: var(--text-secondary);
+  border-bottom-color: var(--stroke-control);
+}
+.win-btn:focus-visible {
+  outline: 2px solid var(--text-primary);
+  outline-offset: 2px;
+}
+.win-btn:disabled {
+  background: var(--bg-control-disabled);
+  color: var(--text-disabled);
+  border-color: var(--stroke-control);
+  cursor: not-allowed;
+}
+
+.win-btn-accent {
+  background: var(--accent);
+  color: var(--accent-on);
+  border-color: rgba(255, 255, 255, 0.08);
+  border-bottom-color: rgba(0, 0, 0, 0.32);
+}
+.win-btn-accent:hover {
+  background: var(--accent-hover);
+}
+.win-btn-accent:active {
+  background: var(--accent-pressed);
+  color: var(--accent-on);
+  opacity: 0.9;
+}
+.win-btn-accent:disabled {
+  background: var(--bg-control-disabled);
+  color: var(--text-disabled);
+  border-color: transparent;
+}
+
+.win-btn-subtle {
+  background: transparent;
+  border-color: transparent;
+}
+.win-btn-subtle:hover {
+  background: var(--bg-subtle-hover);
+}
+.win-btn-subtle:active {
+  background: var(--bg-subtle-pressed);
+}
+
+/* WinUI 3–inspired TextBox / Input with Bottom Accent Focus Line */
+.win-input {
+  height: var(--ctrl-h);
+  padding: 0 var(--ctrl-px);
+  font-family: var(--font-ui);
+  font-size: var(--ctrl-font);
+  color: var(--text-primary);
+  background: var(--bg-input);
+  border: 1px solid var(--stroke-control);
+  border-bottom: 1px solid var(--stroke-strong);
+  border-radius: var(--ctrl-radius);
+  outline: none;
+  transition: background 80ms ease, border-color 80ms ease;
+}
+.win-input::placeholder {
+  color: var(--text-secondary);
+  opacity: 1;
+}
+.win-input:hover {
+  background: var(--bg-control-hover);
+}
+.win-input:focus {
+  background: var(--bg-input-focus);
+  border-bottom: 2px solid var(--accent);
+}
+.win-input:disabled::placeholder {
+  color: var(--text-disabled);
+}
+.win-input:disabled {
+  background: var(--bg-control-disabled);
+  color: var(--text-disabled);
+  border-bottom-color: var(--stroke-control);
+  cursor: not-allowed;
+}
+/* Hide native browser spin buttons on WinUI 3 NumberBox */
+.win-number-input::-webkit-outer-spin-button,
+.win-number-input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+.win-number-input {
+  -moz-appearance: textfield;
+}
+}
+
+@keyframes winui-progress-indeterminate {
+  0% { left: -35%; width: 35%; }
+  60% { left: 100%; width: 45%; }
+  100% { left: 100%; width: 35%; }
+}
+.win-progress-indeterminate {
+  animation: winui-progress-indeterminate 1.6s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+@keyframes winui-ring-spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+.win-ring-spin {
+  animation: winui-ring-spin 1.1s linear infinite;
+}
+.win-control-header {
+  color: var(--text-primary);
+  font-size: var(--ctrl-font);
+  line-height: 20px;
+}
+
+.win-combobox.win-btn {
+  min-width: 64px;
+  justify-content: space-between;
+}
+.win-combobox [data-placeholder='true'],
+.win-combobox-chevron {
+  color: var(--text-secondary);
+}
+.win-combobox:disabled [data-placeholder],
+.win-combobox:disabled .win-combobox-chevron {
+  color: inherit;
+}
+.win-combobox-chevron {
+  flex: none;
+  font-size: 10px;
+}
+
+.win-combobox-menu {
+  position: fixed;
+  z-index: 9999;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 4px;
+  border-radius: 8px;
+  box-shadow: var(--shadow-flyout);
+}
+
+.win-combobox-option {
+  position: relative;
+  display: flex;
+  flex: none;
+  align-items: center;
+  min-height: var(--ctrl-h);
+  padding: 4px var(--ctrl-px);
+  border-radius: var(--ctrl-radius);
+  font-size: var(--ctrl-font);
+  cursor: pointer;
+}
+.win-combobox-option:hover,
+.win-combobox-option[data-active='true'] {
+  background-color: var(--bg-subtle-hover);
+}
+.win-combobox-option[aria-selected='true'] {
+  background-color: var(--bg-subtle-selected);
+}
+.win-combobox-option[aria-selected='true']::before {
+  position: absolute;
+  inset-inline-start: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 3px;
+  height: 16px;
+  border-radius: 2px;
+  background-color: var(--accent);
+  content: '';
+}

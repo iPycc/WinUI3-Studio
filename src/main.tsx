@@ -1,4 +1,13 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
+import './styles/fluent.css';
+import { I18nProvider } from './context/I18nContext';
 import { App } from './App';
-ReactDOM.createRoot(document.getElementById('root')!).render(<React.StrictMode><App /></React.StrictMode>);
+
+ReactDOM.createRoot(document.getElementById('root')!).render(
+  <React.StrictMode>
+    <I18nProvider>
+      <App />
+    </I18nProvider>
+  </React.StrictMode>
+);

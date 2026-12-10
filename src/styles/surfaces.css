@@ -1,0 +1,132 @@
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  font-family: var(--font-ui);
+  color: var(--text-primary);
+  background-color: var(--bg-mica);
+  -webkit-font-smoothing: antialiased;
+}
+
+@layer components {
+/* Windows 11 Mica Base Surface */
+.mica-canvas {
+  background-color: var(--bg-mica);
+  background-image:
+    radial-gradient(ellipse 80% 50% at 0% 0%, var(--accent-mica), transparent 65%),
+    radial-gradient(ellipse 60% 45% at 100% 100%, var(--accent-mica), transparent 60%);
+}
+
+/* WinUI 3 Layer Surface (Gallery Content Host) */
+.winui-layer {
+  background: var(--bg-layer);
+  border: 1px solid var(--stroke-card);
+  border-radius: 8px;
+}
+
+/* WinUI 3 Card Surface (ControlExample / SettingsCard) */
+.fluent-card {
+  background: var(--bg-card);
+  border: 1px solid var(--stroke-card);
+  border-radius: 8px;
+  box-shadow: var(--shadow-card);
+}
+
+/* Fluent Acrylic Flyout / Capsule Surface */
+.fluent-acrylic {
+  background: var(--bg-acrylic);
+  backdrop-filter: blur(30px) saturate(165%);
+  -webkit-backdrop-filter: blur(30px) saturate(165%);
+  border: 1px solid var(--stroke-card);
+}
+
+/* Segoe Fluent Icon glyph */
+.ficon {
+  font-family: var(--font-icon);
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  speak: none;
+}
+
+/* WinUI 3 Skeleton Shimmer Placeholder */
+.winui-skeleton {
+  position: relative;
+  overflow: hidden;
+  background: var(--skeleton-base);
+  border-radius: 4px;
+}
+
+.winui-skeleton::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  transform: translateX(-100%);
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    var(--skeleton-shimmer) 50%,
+    transparent 100%
+  );
+  animation: winui-skeleton-wave 1.45s ease-in-out infinite;
+}
+}
+
+@keyframes winui-skeleton-wave {
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .winui-skeleton::after {
+    animation: none;
+    display: none;
+  }
+}
+
+/* Radial Spread View Transition for Light / Dark Theme Toggle */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+::view-transition-old(root) {
+  z-index: 1;
+}
+::view-transition-new(root) {
+  z-index: 9999;
+}
+
+/* Windows 11 Minimal Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--stroke-strong);
+  border-radius: 999px;
+}
+
+/* XAML Code Syntax Highlighting (Visual Studio Light / Dark) */
+.xaml-tag { color: #800000; }
+.xaml-attr { color: #e50000; }
+.xaml-val { color: #0000ff; }
+.xaml-comment { color: #008000; font-style: italic; }
+
+[data-theme='dark'] .xaml-tag { color: #569cd6; }
+[data-theme='dark'] .xaml-attr { color: #9cdcfe; }
+[data-theme='dark'] .xaml-val { color: #ce9178; }
+[data-theme='dark'] .xaml-comment { color: #6a9955; }

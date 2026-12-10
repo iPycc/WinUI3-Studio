@@ -1,0 +1,50 @@
+/* Visual states for the CSS controls inside the component gallery. */
+[data-sim-state='hover'] .win-stage-interactive .win-btn:not(.win-btn-accent):not(.win-btn-subtle) {
+  background: var(--bg-control-hover);
+}
+[data-sim-state='hover'] .win-stage-interactive .win-btn-accent {
+  background: var(--accent-hover);
+}
+[data-sim-state='hover'] .win-stage-interactive .win-input {
+  background: var(--bg-control-hover);
+}
+[data-sim-state='hover'] .win-stage-interactive [role='switch'],
+[data-sim-state='hover'] .win-stage-interactive input[type='range'] {
+  filter: brightness(1.08);
+}
+
+[data-sim-state='pressed'] .win-stage-interactive .win-btn:not(.win-btn-accent) {
+  background: var(--bg-control-pressed);
+  color: var(--text-secondary);
+}
+[data-sim-state='pressed'] .win-stage-interactive .win-btn-accent {
+  background: var(--accent-pressed);
+}
+[data-sim-state='focused'] .win-stage-interactive button,
+[data-sim-state='focused'] .win-stage-interactive input,
+[data-sim-state='focused'] .win-stage-interactive select,
+[data-sim-state='focused'] .win-stage-interactive textarea,
+[data-sim-state='focused'] .win-stage-interactive a,
+[data-sim-state='focused'] .win-stage-interactive [role='switch'] {
+  outline: 2px solid var(--text-primary);
+  outline-offset: 2px;
+}
+[data-sim-state='focused'] .win-stage-interactive .win-input {
+  outline: none;
+  background: var(--bg-input-focus);
+  border-bottom: 2px solid var(--accent);
+}
+
+[data-sim-state='disabled'] .win-stage-interactive {
+  pointer-events: none;
+}
+
+[data-sim-state='disabled'] .win-stage-interactive :is(.win-input, .win-btn) {
+  background: var(--bg-control-disabled);
+  border-color: var(--stroke-control);
+  color: var(--text-disabled);
+}
+[data-sim-state='disabled'] .win-stage-interactive .win-input::placeholder,
+[data-sim-state='disabled'] .win-stage-interactive :is(.win-combobox-chevron, [data-placeholder='true']) {
+  color: var(--text-disabled);
+}
