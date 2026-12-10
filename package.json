@@ -6,6 +6,8 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc && vite build",
+    "test": "node --test tests/xamlEngine.test.mjs tests/xamlLayout.test.mjs",
+    "test:native": "node tests/winui-native.mjs",
     "preview": "vite preview"
   },
   "dependencies": {
