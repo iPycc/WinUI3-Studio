@@ -1,2 +1,187 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" /><link rel="icon" href="/favicon.svg" /><title>WinUI3 Studio</title></head><body><div id="root"></div><script type="module" src="/src/main.tsx"></script></body></html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>WinUI3 Studio</title>
+    <script>
+      try {
+        var t = localStorage.getItem('winui3-studio-theme');
+        if (t !== 'dark' && t !== 'light') {
+          t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    </script>
+    <style>
+      .boot-shell {
+        --boot-bg: #f3f3f3;
+        --boot-card: #ffffff;
+        --boot-stroke: rgba(0, 0, 0, 0.062);
+        --boot-divider: rgba(0, 0, 0, 0.082);
+        --boot-skel: rgba(0, 0, 0, 0.055);
+        --boot-shimmer: rgba(255, 255, 255, 0.58);
+        --boot-capsule: rgba(252, 252, 252, 0.86);
+        position: fixed;
+        inset: 0;
+        background: var(--boot-bg);
+        overflow: hidden;
+        font-family: 'Segoe UI Variable', 'Segoe UI', sans-serif;
+      }
+      [data-theme='dark'] .boot-shell {
+        --boot-bg: #202020;
+        --boot-card: #2d2d2d;
+        --boot-stroke: rgba(255, 255, 255, 0.068);
+        --boot-divider: rgba(255, 255, 255, 0.084);
+        --boot-skel: rgba(255, 255, 255, 0.075);
+        --boot-shimmer: rgba(255, 255, 255, 0.085);
+        --boot-capsule: rgba(44, 44, 44, 0.88);
+      }
+      .boot-skel {
+        position: relative;
+        overflow: hidden;
+        background: var(--boot-skel);
+        border-radius: 4px;
+      }
+      .boot-skel::after {
+        content: '';
+        position: absolute;
+        inset: 0;
+        transform: translateX(-100%);
+        background: linear-gradient(90deg, transparent, var(--boot-shimmer), transparent);
+        animation: boot-wave 1.45s ease-in-out infinite;
+      }
+      @keyframes boot-wave { 100% { transform: translateX(100%); } }
+      @media (prefers-reduced-motion: reduce) { .boot-skel::after { animation: none; display: none; } }
+      .boot-capsule {
+        position: fixed;
+        top: 12px;
+        left: 50%;
+        transform: translateX(-50%);
+        height: 46px;
+        width: min(560px, calc(100vw - 24px));
+        border-radius: 999px;
+        background: var(--boot-capsule);
+        border: 1px solid var(--boot-stroke);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 14px;
+        gap: 12px;
+        box-sizing: border-box;
+      }
+      .boot-body {
+        max-width: 1152px;
+        margin: 0 auto;
+        padding: 88px 24px 24px;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        box-sizing: border-box;
+      }
+      .boot-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 12px;
+        padding-bottom: 16px;
+        border-bottom: 1px solid var(--boot-divider);
+      }
+      .boot-grid-3 {
+        display: grid;
+        grid-template-columns: repeat(12, minmax(0, 1fr));
+        gap: 14px;
+      }
+      .boot-card {
+        background: var(--boot-card);
+        border: 1px solid var(--boot-stroke);
+        border-radius: 8px;
+        padding: 16px;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+      .boot-c5 { grid-column: span 5; }
+      .boot-c4 { grid-column: span 4; }
+      .boot-c3 { grid-column: span 3; }
+      .boot-grid-4 {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 10px;
+      }
+      @media (max-width: 1023px) {
+        .boot-c5, .boot-c4, .boot-c3 { grid-column: span 12; }
+        .boot-grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root">
+      <div class="boot-shell" role="status" aria-busy="true" aria-label="Loading WinUI3 Studio">
+        <div class="boot-capsule" aria-hidden="true">
+          <div class="boot-skel" style="width:24px;height:24px;border-radius:6px"></div>
+          <div style="display:flex;gap:8px;flex:1;justify-content:center">
+            <div class="boot-skel" style="width:64px;height:28px;border-radius:999px"></div>
+            <div class="boot-skel" style="width:64px;height:28px;border-radius:999px"></div>
+            <div class="boot-skel" style="width:64px;height:28px;border-radius:999px"></div>
+            <div class="boot-skel" style="width:64px;height:28px;border-radius:999px"></div>
+          </div>
+          <div class="boot-skel" style="width:68px;height:24px;border-radius:999px"></div>
+        </div>
+        <div class="boot-body" aria-hidden="true">
+          <div class="boot-header">
+            <div style="display:flex;align-items:center;gap:12px">
+              <div class="boot-skel" style="width:40px;height:40px;border-radius:8px"></div>
+              <div style="display:flex;flex-direction:column;gap:8px">
+                <div class="boot-skel" style="width:144px;height:20px"></div>
+                <div class="boot-skel" style="width:220px;height:12px"></div>
+              </div>
+            </div>
+            <div style="display:flex;gap:8px">
+              <div class="boot-skel" style="width:110px;height:32px"></div>
+              <div class="boot-skel" style="width:82px;height:32px"></div>
+              <div class="boot-skel" style="width:92px;height:32px"></div>
+            </div>
+          </div>
+          <div class="boot-grid-3">
+            <div class="boot-card boot-c5">
+              <div class="boot-skel" style="width:112px;height:16px"></div>
+              <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:8px">
+                <div class="boot-skel" style="height:56px;border-radius:6px"></div>
+                <div class="boot-skel" style="height:56px;border-radius:6px"></div>
+                <div class="boot-skel" style="height:56px;border-radius:6px"></div>
+                <div class="boot-skel" style="height:56px;border-radius:6px"></div>
+              </div>
+            </div>
+            <div class="boot-card boot-c4">
+              <div class="boot-skel" style="width:112px;height:16px"></div>
+              <div class="boot-skel" style="height:120px;border-radius:6px"></div>
+            </div>
+            <div class="boot-card boot-c3">
+              <div class="boot-skel" style="width:96px;height:16px"></div>
+              <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:6px">
+                <div class="boot-skel" style="height:36px"></div>
+                <div class="boot-skel" style="height:36px"></div>
+                <div class="boot-skel" style="height:36px"></div>
+                <div class="boot-skel" style="height:36px"></div>
+                <div class="boot-skel" style="height:36px"></div>
+                <div class="boot-skel" style="height:36px"></div>
+                <div class="boot-skel" style="height:36px"></div>
+                <div class="boot-skel" style="height:36px"></div>
+              </div>
+            </div>
+          </div>
+          <div class="boot-grid-4">
+            <div class="boot-card"><div class="boot-skel" style="width:96px;height:16px"></div><div class="boot-skel" style="width:100%;height:12px"></div></div>
+            <div class="boot-card"><div class="boot-skel" style="width:108px;height:16px"></div><div class="boot-skel" style="width:100%;height:12px"></div></div>
+            <div class="boot-card"><div class="boot-skel" style="width:88px;height:16px"></div><div class="boot-skel" style="width:100%;height:12px"></div></div>
+            <div class="boot-card"><div class="boot-skel" style="width:100px;height:16px"></div><div class="boot-skel" style="width:100%;height:12px"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

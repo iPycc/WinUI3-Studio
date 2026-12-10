@@ -1,33 +1,223 @@
-import React, { useState } from 'react';
+import React,{ lazy,Suspense,useEffect,useMemo,useRef,useState } from 'react';
 import { CapsuleNav } from './components/CapsuleNav';
+import { HomeView } from './components/home/HomeView';
+import { ViewSkeleton } from './components/ViewSkeleton';
 import { ThemeProvider } from './context/ThemeContext';
-import type { AppView, ControlGroup } from './types/winui';
 import controlsData from './data/controls';
-import { ControlPreview } from './components/gallery/ControlPreview';
-const groups: ControlGroup[] = controlsData as ControlGroup[];
-function StudioShell() {
-  const [view, setView] = useState<AppView>('home');
-  const [selectedId, setSelectedId] = useState('Button');
-  const controls = groups.flatMap(group => group.items);
-  const selected = controls.find(item => item.id === selectedId) || controls[0];
-  return <div className="h-screen w-screen mica-canvas overflow-auto">
-    <CapsuleNav activeView={view} onChangeView={setView} totalControls={controls.length} totalIcons={0} canvasCount={0} />
-    <main className="pt-24 px-8 pb-8 max-w-6xl mx-auto">
-      <h1 className="text-2xl font-semibold">WinUI3 Studio</h1>
-      <div className="mt-6 flex gap-8">
-        <nav className="w-64 shrink-0 flex flex-col gap-4" aria-label="Components">
-          {groups.map(group => <section key={group.id}>
-            <h2 className="font-semibold mb-2">{group.zhTitle}</h2>
-            {group.items.map(item => <button type="button" className="win-btn m-1" key={item.id} onClick={() => setSelectedId(item.id)}>{item.title}</button>)}
-          </section>)}
-        </nav>
-        <section className="flex-1 min-w-0">
-          {selected && <h2 className="text-xl mb-4">{selected.title}</h2>}
-          {selected && <ControlPreview controlId={selected.id} title={selected.title} />}
-        </section>
-      </div>
-    </main>
-  </div>;
+import iconsData from './data/icons.json';
+import type { AppView,ControlGroup,ControlItem,FluentIconItem } from './types/winui';
+import type { WindowDoc,WindowStarterKind } from './utils/xamlEngine';
+import {
+appendChildNode,
+createCleanXamlNode,
+createWindowDocument,
+DEFAULT_APP_RESOURCES_XAML,
+isStoredWindowDocument,
+nextAvailableClassName,
+nextNodeId,
+} from './utils/xamlEngine';
+
+const ControlGalleryView = lazy(() => import('./components/gallery/ControlGalleryView').then(module => ({ default: module.ControlGalleryView })));
+const WorkbenchView = lazy(() => import('./components/workbench/WorkbenchView').then(module => ({ default: module.WorkbenchView })));
+const FontIconBrowserView = lazy(() => import('./components/icons/FontIconBrowserView').then(module => ({ default: module.FontIconBrowserView })));
+
+const GROUPS = controlsData as ControlGroup[];
+const ICONS = iconsData as FluentIconItem[];
+
+const STORAGE_KEY = 'winui3_workbench_windows_v2';
+
+function loadSavedWorkspace(): { windows: WindowDoc[]; activeWindowId: string | null; appResourcesXaml: string } {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY);
+    if (!raw) return { windows: [], activeWindowId: null, appResourcesXaml: DEFAULT_APP_RESOURCES_XAML };
+    const parsed = JSON.parse(raw);
+    if (Array.isArray(parsed?.windows)) {
+      const ids = new Set<string>();
+      const windows = parsed.windows.filter((doc: unknown): doc is WindowDoc => {
+        if (!isStoredWindowDocument(doc) || ids.has(doc.id)) return false;
+        ids.add(doc.id);
+        return true;
+      });
+      return {
+        windows,
+        activeWindowId: ids.has(parsed.activeWindowId) ? parsed.activeWindowId : windows[0]?.id ?? null,
+        appResourcesXaml: typeof parsed.appResourcesXaml === 'string' ? parsed.appResourcesXaml : DEFAULT_APP_RESOURCES_XAML,
+      };
+    }
+  } catch {
+    // ignore corrupt localStorage
+  }
+  return { windows: [], activeWindowId: null, appResourcesXaml: DEFAULT_APP_RESOURCES_XAML };
 }
-export const App = () => <ThemeProvider><StudioShell /></ThemeProvider>;
+
+const AppShell: React.FC = () => {
+  const initial = useMemo(() => loadSavedWorkspace(), []);
+  const [activeView, setActiveView] = useState<AppView>('home');
+  const [selectedControlId, setSelectedControlId] = useState<string>('Button');
+  type Workspace = Pick<typeof initial, 'windows' | 'appResourcesXaml'>;
+  type History = { current: Workspace; past: Workspace[]; future: Workspace[] };
+  const [history, setHistory] = useState<History>({ current: initial, past: [], future: [] });
+  const historyRef = useRef(history);
+  const { current: { windows, appResourcesXaml }, past, future } = history;
+  const publishHistory = (next: History) => {
+    historyRef.current = next;
+    setHistory(next);
+  };
+  const commitWorkspace = (update: (workspace: Workspace) => Workspace) => {
+    const { current, past } = historyRef.current;
+    const next = update(current);
+    if (next === current) return;
+    publishHistory({ current: next, past: [...past.slice(-59), current], future: [] });
+  };
+  const commitWindows = (update: (docs: WindowDoc[]) => WindowDoc[]) => {
+    commitWorkspace(current => {
+      const windows = update(current.windows);
+      const unchanged = windows.length === current.windows.length && windows.every((doc, i) => doc === current.windows[i]);
+      return unchanged ? current : { ...current, windows };
+    });
+  };
+  const undo = () => {
+    const { current, past, future } = historyRef.current;
+    const previous = past.at(-1);
+    if (!previous) return false;
+    publishHistory({ current: previous, past: past.slice(0, -1), future: [current, ...future.slice(0, 59)] });
+    return true;
+  };
+  const redo = () => {
+    const { current, past, future } = historyRef.current;
+    const [next, ...rest] = future;
+    if (!next) return false;
+    publishHistory({ current: next, past: [...past.slice(-59), current], future: rest });
+    return true;
+  };
+  const [activeWindowId, setActiveWindowId] = useState<string | null>(initial.activeWindowId);
+  const setAppResourcesXaml = (code: string) => {
+    commitWorkspace(current => current.appResourcesXaml === code ? current : { ...current, appResourcesXaml: code });
+  };
+  const xamlDrafts = useRef(new Map<string, { text: string; base: string }>());
+
+  useEffect(() => {
+    if (history.current === initial && history.future.length === 0 && activeWindowId === initial.activeWindowId) return;
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify({ windows, activeWindowId, appResourcesXaml }));
+    } catch {
+      // ignore quota errors
+    }
+  }, [history.current, history.future.length, initial, windows, activeWindowId, appResourcesXaml]);
+
+  const totalControls = useMemo(
+    () => GROUPS.reduce((s, g) => s + g.items.length, 0),
+    []
+  );
+
+  const insertIntoActiveOrNewWindow = (node: ReturnType<typeof createCleanXamlNode>) => {
+    const current = historyRef.current.current.windows;
+    if (current.length === 0) {
+      const doc = createWindowDocument('MainWindow', 'WinUI3App.MainWindow', 'Mica', 'blank');
+      doc.root = appendChildNode(doc.root, doc.root.id, node);
+      commitWindows(() => [doc]);
+      setActiveWindowId(doc.id);
+    } else {
+      const targetId = current.find(w => w.id === activeWindowId)?.id ?? current[0].id;
+      commitWindows(prev => prev.map(w =>
+        w.id === targetId ? { ...w, root: appendChildNode(w.root, w.root.id, node) } : w));
+    }
+    setActiveView('builder');
+  };
+
+  const handleAddControlToBuilder = (item: ControlItem) => {
+    insertIntoActiveOrNewWindow(createCleanXamlNode(item.id, item.title));
+  };
+
+  const handleInsertIconToBuilder = (code: string) => {
+    insertIntoActiveOrNewWindow({
+      id: nextNodeId(),
+      tag: 'FontIcon',
+      attrs: { FontFamily: 'Segoe Fluent Icons', Glyph: `&#x${code};`, FontSize: '24' },
+      children: [],
+    });
+  };
+
+  const handleQuickCreateWindow = (starter: WindowStarterKind) => {
+    const current = historyRef.current.current.windows;
+    const defaultTitle = current.length === 0 ? 'MainWindow' : `Window${current.length + 1}`;
+    const className = nextAvailableClassName(`WinUI3App.${defaultTitle}`, current);
+    const doc = createWindowDocument(className.split('.').at(-1)!, className, 'Mica', starter, 'Window');
+    commitWindows(prev => [...prev, doc]);
+    setActiveWindowId(doc.id);
+    setActiveView('builder');
+  };
+
+  const handleOpenWindow = (windowId: string) => {
+    setActiveWindowId(windowId);
+    setActiveView('builder');
+  };
+
+  return (
+    <div className="h-screen w-screen overflow-hidden mica-canvas relative">
+      <CapsuleNav
+        activeView={activeView}
+        onChangeView={setActiveView}
+        totalControls={totalControls}
+        totalIcons={ICONS.length}
+        canvasCount={windows.length}
+      />
+
+      {activeView === 'home' && (
+        <HomeView
+          groups={GROUPS}
+          totalControls={totalControls}
+          totalIcons={ICONS.length}
+          windows={windows}
+          onNavigate={setActiveView}
+          onQuickCreateWindow={handleQuickCreateWindow}
+          onOpenWindow={handleOpenWindow}
+          onSelectControl={setSelectedControlId}
+        />
+      )}
+
+      <Suspense fallback={<ViewSkeleton view={activeView} hasWindows={windows.length > 0} />}>
+        {activeView === 'builder' && (
+          <WorkbenchView
+            groups={GROUPS}
+            windows={windows}
+            commitWindows={commitWindows}
+            canUndo={past.length > 0}
+            canRedo={future.length > 0}
+            undo={undo}
+            redo={redo}
+            activeWindowId={activeWindowId}
+            setActiveWindowId={setActiveWindowId}
+            xamlDrafts={xamlDrafts.current}
+            appResourcesXaml={appResourcesXaml}
+            setAppResourcesXaml={setAppResourcesXaml}
+          />
+        )}
+
+        {activeView === 'gallery' && (
+          <ControlGalleryView
+            groups={GROUPS}
+            selectedId={selectedControlId}
+            onSelectControl={setSelectedControlId}
+            onAddToBuilder={handleAddControlToBuilder}
+          />
+        )}
+
+        {activeView === 'icons' && (
+          <FontIconBrowserView
+            icons={ICONS}
+            onInsertIconToBuilder={handleInsertIconToBuilder}
+          />
+        )}
+      </Suspense>
+    </div>
+  );
+};
+
+export const App: React.FC = () => (
+  <ThemeProvider>
+    <AppShell />
+  </ThemeProvider>
+);
+
 export default App;
