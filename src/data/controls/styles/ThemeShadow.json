@@ -1,0 +1,26 @@
+{
+  "id": "ThemeShadow",
+  "title": "ThemeShadow",
+  "groupId": "Styles",
+  "isNew": true,
+  "isUpdated": false,
+  "tags": [
+    "depth",
+    "elevation"
+  ],
+  "docs": [
+    {
+      "title": "Z-depth and shadow design guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/shadows"
+    },
+    {
+      "title": "ThemeShadow - API",
+      "uri": "https://learn.microsoft.com/en-us/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.themeshadow"
+    }
+  ],
+  "related": [
+    "Acrylic"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "主题立体阴影"
+}

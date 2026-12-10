@@ -1,0 +1,33 @@
+{
+  "id": "Composition",
+  "title": "Composition",
+  "groupId": "Motion",
+  "isNew": true,
+  "isUpdated": false,
+  "tags": [
+    "composition",
+    "Visual layer",
+    "ElementCompositionPreview",
+    "transform",
+    "clip"
+  ],
+  "docs": [
+    {
+      "title": "Composition overview",
+      "uri": "https://learn.microsoft.com/windows/apps/windows-app-sdk/composition"
+    },
+    {
+      "title": "ElementCompositionPreview - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.hosting.elementcompositionpreview"
+    },
+    {
+      "title": "Visual - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.composition.visual"
+    }
+  ],
+  "related": [
+    "XamlCompInterop"
+  ],
+  "fidelity": "native-api",
+  "zhTitle": "底层合成动画"
+}

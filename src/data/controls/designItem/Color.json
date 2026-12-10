@@ -1,0 +1,30 @@
+{
+  "id": "Color",
+  "title": "Color",
+  "groupId": "DesignItem",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "palette",
+    "brush",
+    "accent color",
+    "theme color"
+  ],
+  "docs": [
+    {
+      "title": "Colors in Windows 11",
+      "uri": "https://learn.microsoft.com/windows/apps/design/signature-experiences/color"
+    },
+    {
+      "title": "Windows UI Kit (Figma)",
+      "uri": "https://aka.ms/WinUI/3.0-figma-toolkit"
+    },
+    {
+      "title": "WinUI Theme Resources (GitHub)",
+      "uri": "https://github.com/microsoft/microsoft-ui-xaml/blob/main/controls/dev/CommonStyles/Common_themeresources_any.xaml"
+    }
+  ],
+  "related": [],
+  "fidelity": "web-sim",
+  "zhTitle": "色彩系统"
+}

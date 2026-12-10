@@ -1,0 +1,32 @@
+{
+  "id": "XamlCompInterop",
+  "title": "Animation interop",
+  "groupId": "Motion",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "composition",
+    "Visual layer",
+    "expression animation",
+    "interop"
+  ],
+  "docs": [
+    {
+      "title": "Quickstart: Motion",
+      "uri": "https://learn.microsoft.com/windows/apps/design/signature-experiences/motion"
+    },
+    {
+      "title": "Composition Animation - API",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/composition/visual-layer"
+    },
+    {
+      "title": "Guidelines - Xaml Property Animations",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/motion/xaml-property-animations"
+    }
+  ],
+  "related": [
+    "EasingFunction"
+  ],
+  "fidelity": "native-api",
+  "zhTitle": "合成视觉互操作"
+}

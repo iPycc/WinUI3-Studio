@@ -1,0 +1,20 @@
+{
+  "id": "CompactSizing",
+  "title": "Compact Sizing",
+  "groupId": "Styles",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "density",
+    "compact sizing"
+  ],
+  "docs": [
+    {
+      "title": "Compact sizing",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/compact-sizing"
+    }
+  ],
+  "related": [],
+  "fidelity": "web-sim",
+  "zhTitle": "紧凑尺寸规范"
+}

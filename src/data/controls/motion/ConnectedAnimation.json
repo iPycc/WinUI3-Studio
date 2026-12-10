@@ -1,0 +1,36 @@
+{
+  "id": "ConnectedAnimation",
+  "title": "Connected Animation",
+  "groupId": "Motion",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "connected animation",
+    "continuity",
+    "page transition"
+  ],
+  "docs": [
+    {
+      "title": "ConnectedAnimation - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.animation.connectedanimation"
+    },
+    {
+      "title": "ConnectedAnimationService - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.animation.connectedanimationservice"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/motion/connected-animation"
+    },
+    {
+      "title": "Quickstart: Motion",
+      "uri": "https://learn.microsoft.com/windows/apps/design/signature-experiences/motion"
+    }
+  ],
+  "related": [
+    "PageTransition",
+    "ThemeTransition"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "连续共享动画"
+}

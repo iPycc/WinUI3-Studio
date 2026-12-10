@@ -1,0 +1,25 @@
+{
+  "id": "SystemBackdropElement",
+  "title": "SystemBackdropElement",
+  "groupId": "Styles",
+  "isNew": true,
+  "isUpdated": false,
+  "tags": [
+    "Mica",
+    "Acrylic",
+    "material"
+  ],
+  "docs": [
+    {
+      "title": "SystemBackdropElement - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.systembackdropelement"
+    },
+    {
+      "title": "Apply a system backdrop to any XAML element",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/system-backdrops#apply-a-system-backdrop-to-any-xaml-element"
+    }
+  ],
+  "related": [],
+  "fidelity": "native-api",
+  "zhTitle": "背景材质元素"
+}

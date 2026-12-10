@@ -1,0 +1,26 @@
+{
+  "id": "Line",
+  "title": "Line",
+  "groupId": "Styles",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "stroke",
+    "draw line"
+  ],
+  "docs": [
+    {
+      "title": "Lines - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.shapes"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/shapes"
+    }
+  ],
+  "related": [
+    "Shape"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "直线图形"
+}

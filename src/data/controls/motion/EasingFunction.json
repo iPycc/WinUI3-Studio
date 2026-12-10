@@ -1,0 +1,32 @@
+{
+  "id": "EasingFunction",
+  "title": "Easing Functions",
+  "groupId": "Motion",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "animation curve",
+    "velocity"
+  ],
+  "docs": [
+    {
+      "title": "EasingFunctionBase - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.animation.easingfunctionbase"
+    },
+    {
+      "title": "Timing and Easing",
+      "uri": "https://learn.microsoft.com/windows/apps/design/motion/timing-and-easing"
+    },
+    {
+      "title": "Quickstart: Motion",
+      "uri": "https://learn.microsoft.com/windows/apps/design/signature-experiences/motion"
+    }
+  ],
+  "related": [
+    "ConnectedAnimation",
+    "PageTransition",
+    "ThemeTransition"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "缓动函数曲线"
+}

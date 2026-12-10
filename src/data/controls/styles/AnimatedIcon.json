@@ -1,0 +1,36 @@
+{
+  "id": "AnimatedIcon",
+  "title": "AnimatedIcon",
+  "groupId": "Styles",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "animated icon",
+    "icon animation",
+    "Lottie icon"
+  ],
+  "docs": [
+    {
+      "title": "AnimatedIcon - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.animatedicon"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/animated-icon"
+    },
+    {
+      "title": "Lottie Overview",
+      "uri": "https://learn.microsoft.com/windows/communitytoolkit/animations/lottie"
+    },
+    {
+      "title": "AnimatedVisualPlayer - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.animatedvisualplayer"
+    }
+  ],
+  "related": [
+    "AnimatedVisualPlayer",
+    "IconElement"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "动态矢量图标"
+}

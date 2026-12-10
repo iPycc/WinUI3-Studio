@@ -1,0 +1,25 @@
+{
+  "id": "Geometry",
+  "title": "Geometry",
+  "groupId": "DesignItem",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "path",
+    "vector",
+    "figures"
+  ],
+  "docs": [
+    {
+      "title": "Geometry in Windows 11",
+      "uri": "https://learn.microsoft.com/windows/apps/design/signature-experiences/geometry"
+    },
+    {
+      "title": "WinUI Theme Resources (GitHub)",
+      "uri": "https://github.com/microsoft/microsoft-ui-xaml/blob/main/controls/dev/CommonStyles/Common_themeresources_any.xaml"
+    }
+  ],
+  "related": [],
+  "fidelity": "web-sim",
+  "zhTitle": "矢量几何路径"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "PageTransition",
+  "title": "Page Transitions",
+  "groupId": "Motion",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "page transition",
+    "navigation transition",
+    "NavigationTransitionInfo"
+  ],
+  "docs": [
+    {
+      "title": "NavigationThemeTransition - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.Media.Animation.NavigationThemeTransition"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/motion/page-transitions"
+    },
+    {
+      "title": "Quickstart: Motion",
+      "uri": "https://learn.microsoft.com/windows/apps/design/signature-experiences/motion"
+    }
+  ],
+  "related": [
+    "ConnectedAnimation",
+    "ThemeTransition"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "页面切换过渡"
+}

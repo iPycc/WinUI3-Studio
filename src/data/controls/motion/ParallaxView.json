@@ -1,0 +1,26 @@
+{
+  "id": "ParallaxView",
+  "title": "ParallaxView",
+  "groupId": "Motion",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "scrolling effect"
+  ],
+  "docs": [
+    {
+      "title": "ParallaxView - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.Controls.Parallaxview"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/motion/parallax"
+    }
+  ],
+  "related": [
+    "ScrollView",
+    "ScrollViewer"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "视差滚动视图"
+}

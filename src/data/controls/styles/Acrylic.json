@@ -1,0 +1,31 @@
+{
+  "id": "Acrylic",
+  "title": "AcrylicBrush",
+  "groupId": "Styles",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "acrylic",
+    "material",
+    "translucent",
+    "blur",
+    "AcrylicBrush"
+  ],
+  "docs": [
+    {
+      "title": "AcrylicBrush - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.acrylicbrush"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/design/style/acrylic"
+    }
+  ],
+  "related": [
+    "SystemBackdrops",
+    "RadialGradientBrush",
+    "ThemeShadow"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "亚克力画刷"
+}

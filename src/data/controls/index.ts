@@ -9,4 +9,7 @@ import dialogsAndFlyouts from './dialogsAndFlyouts/index.ts';
 import dateAndTime from './dateAndTime/index.ts';
 import scrolling from './scrolling/index.ts';
 import media from './media/index.ts';
-export default [basicInput, text, navigation, layout, collections, menusAndToolbars, statusAndInfo, dialogsAndFlyouts, dateAndTime, scrolling, media];
+import styles from './styles/index.ts';
+import motion from './motion/index.ts';
+import designItem from './designItem/index.ts';
+export default [basicInput, text, navigation, layout, collections, menusAndToolbars, statusAndInfo, dialogsAndFlyouts, dateAndTime, scrolling, media, styles, motion, designItem];

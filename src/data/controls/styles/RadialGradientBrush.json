@@ -1,0 +1,27 @@
+{
+  "id": "RadialGradientBrush",
+  "title": "RadialGradientBrush",
+  "groupId": "Styles",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "gradient",
+    "radial gradient",
+    "brush"
+  ],
+  "docs": [
+    {
+      "title": "RadialGradientBrush - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.RadialGradientBrush"
+    },
+    {
+      "title": "XAML brushes",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/platform/xaml/brushes"
+    }
+  ],
+  "related": [
+    "Acrylic"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "径向渐变画刷"
+}

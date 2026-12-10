@@ -1,0 +1,30 @@
+{
+  "id": "Shape",
+  "title": "Shape",
+  "groupId": "Styles",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "shapes",
+    "ellipse",
+    "rectangle",
+    "polygon",
+    "path",
+    "circle"
+  ],
+  "docs": [
+    {
+      "title": "Shapes - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.shapes"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/shapes"
+    }
+  ],
+  "related": [
+    "Line"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "基础几何图形"
+}

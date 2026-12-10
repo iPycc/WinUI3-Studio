@@ -1,0 +1,47 @@
+{
+  "id": "IconElement",
+  "title": "IconElement",
+  "groupId": "Styles",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "BitmapIcon",
+    "FontIcon",
+    "PathIcon",
+    "SymbolIcon",
+    "ImageIcon",
+    "AnimatedIcon"
+  ],
+  "docs": [
+    {
+      "title": "BitmapIcon - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.bitmapicon"
+    },
+    {
+      "title": "FontIcon - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.fonticon"
+    },
+    {
+      "title": "ImageIcon - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.imageicon"
+    },
+    {
+      "title": "PathIcon - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.pathicon"
+    },
+    {
+      "title": "SymbolIcon - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.symbolicon"
+    },
+    {
+      "title": "Icon Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/icons"
+    }
+  ],
+  "related": [
+    "AnimatedIcon",
+    "AppBarButton"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "图标元素"
+}

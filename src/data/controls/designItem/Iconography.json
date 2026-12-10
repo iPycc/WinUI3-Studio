@@ -1,0 +1,32 @@
+{
+  "id": "Iconography",
+  "title": "Iconography",
+  "groupId": "DesignItem",
+  "isNew": false,
+  "isUpdated": true,
+  "tags": [
+    "icons",
+    "glyph",
+    "Segoe Fluent Icons",
+    "FontIcon",
+    "SymbolIcon",
+    "icon font"
+  ],
+  "docs": [
+    {
+      "title": "Iconography in Windows",
+      "uri": "https://learn.microsoft.com/windows/apps/design/iconography#system-icons"
+    },
+    {
+      "title": "Segoe Fluent Icons font",
+      "uri": "https://learn.microsoft.com/windows/apps/design/iconography/segoe-fluent-icons-font"
+    },
+    {
+      "title": "Segoe MDL2 Assets font",
+      "uri": "https://learn.microsoft.com/windows/apps/design/iconography/segoe-ui-symbol-font"
+    }
+  ],
+  "related": [],
+  "fidelity": "web-sim",
+  "zhTitle": "图标设计体系"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "SystemBackdrops",
+  "title": "System Backdrops (Mica/Acrylic)",
+  "groupId": "Styles",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "Mica",
+    "Acrylic",
+    "window material"
+  ],
+  "docs": [
+    {
+      "title": "SystemBackdrop - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.systembackdrop"
+    },
+    {
+      "title": "MicaBackdrop - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.micabackdrop"
+    },
+    {
+      "title": "DesktopAcrylicBackdrop - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.desktopacrylicbackdrop"
+    },
+    {
+      "title": "MicaController - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.composition.systembackdrops.micacontroller"
+    },
+    {
+      "title": "DesktopAcrylicController - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.composition.systembackdrops.desktopacryliccontroller"
+    },
+    {
+      "title": "System backdrops",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/system-backdrops"
+    }
+  ],
+  "related": [
+    "Acrylic"
+  ],
+  "fidelity": "native-api",
+  "zhTitle": "系统背景材质"
+}

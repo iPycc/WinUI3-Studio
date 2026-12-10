@@ -1,0 +1,32 @@
+{
+  "id": "ImplicitTransition",
+  "title": "Implicit Transitions",
+  "groupId": "Motion",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "implicit animation",
+    "transition",
+    "property animation"
+  ],
+  "docs": [
+    {
+      "title": "Transitions - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.uielement.transitions"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/motion/motion-in-practice#implicit-animations"
+    },
+    {
+      "title": "Quickstart: Motion",
+      "uri": "https://learn.microsoft.com/windows/apps/design/signature-experiences/motion"
+    }
+  ],
+  "related": [
+    "PageTransition",
+    "ThemeTransition"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "隐式属性过渡"
+}

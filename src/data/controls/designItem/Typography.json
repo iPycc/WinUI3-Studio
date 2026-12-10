@@ -1,0 +1,27 @@
+{
+  "id": "Typography",
+  "title": "Typography",
+  "groupId": "DesignItem",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "font",
+    "text style",
+    "TitleTextBlockStyle",
+    "BodyTextBlockStyle",
+    "font size"
+  ],
+  "docs": [
+    {
+      "title": "Typography in Windows Apps",
+      "uri": "https://learn.microsoft.com/windows/apps/design/signature-experiences/typography"
+    },
+    {
+      "title": "XAML theme resources",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/platform/xaml/xaml-theme-resources#the-xaml-type-ramp"
+    }
+  ],
+  "related": [],
+  "fidelity": "web-sim",
+  "zhTitle": "字体层级规范"
+}

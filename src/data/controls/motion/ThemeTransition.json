@@ -1,0 +1,32 @@
+{
+  "id": "ThemeTransition",
+  "title": "Theme Transitions",
+  "groupId": "Motion",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "theme transition",
+    "entrance animation",
+    "EntranceThemeTransition"
+  ],
+  "docs": [
+    {
+      "title": "Transitions - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.uielement.transitions"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/motion/xaml-animation#animations-available-in-the-library"
+    },
+    {
+      "title": "Quickstart: Motion",
+      "uri": "https://learn.microsoft.com/windows/apps/design/signature-experiences/motion"
+    }
+  ],
+  "related": [
+    "ImplicitTransition",
+    "PageTransition"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "主题入场过渡"
+}

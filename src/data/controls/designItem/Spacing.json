@@ -1,0 +1,21 @@
+{
+  "id": "Spacing",
+  "title": "Spacing",
+  "groupId": "DesignItem",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "margin",
+    "padding",
+    "layout spacing"
+  ],
+  "docs": [
+    {
+      "title": "Content design basics",
+      "uri": "https://learn.microsoft.com/windows/apps/design/basics/content-basics"
+    }
+  ],
+  "related": [],
+  "fidelity": "web-sim",
+  "zhTitle": "间距网格规范"
+}
