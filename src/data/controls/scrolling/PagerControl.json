@@ -1,0 +1,29 @@
+{
+  "id": "PagerControl",
+  "title": "PagerControl",
+  "groupId": "Scrolling",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "pagination",
+    "pages",
+    "navigation"
+  ],
+  "docs": [
+    {
+      "title": "PagerControl - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.pagercontrol?view=windows-app-sdk-2.0-experimental&preserve-view=true"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/pager-control"
+    }
+  ],
+  "related": [
+    "PipsPager",
+    "ItemsRepeater",
+    "ListView"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "数字分页控件"
+}

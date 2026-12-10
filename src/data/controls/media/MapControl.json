@@ -1,0 +1,25 @@
+{
+  "id": "MapControl",
+  "title": "MapControl",
+  "groupId": "Media",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "maps",
+    "geography",
+    "location"
+  ],
+  "docs": [
+    {
+      "title": "MapControl - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.mapcontrol"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/map-control"
+    }
+  ],
+  "related": [],
+  "fidelity": "native-api",
+  "zhTitle": "地图控件"
+}

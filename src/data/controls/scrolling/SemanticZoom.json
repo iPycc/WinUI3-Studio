@@ -1,0 +1,27 @@
+{
+  "id": "SemanticZoom",
+  "title": "SemanticZoom",
+  "groupId": "Scrolling",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "semantic zoom",
+    "grouped view"
+  ],
+  "docs": [
+    {
+      "title": "SemanticZoom - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.semanticzoom"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/semantic-zoom"
+    }
+  ],
+  "related": [
+    "GridView",
+    "ListView"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "语义缩放视图"
+}

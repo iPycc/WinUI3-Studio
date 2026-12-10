@@ -1,0 +1,26 @@
+{
+  "id": "PersonPicture",
+  "title": "PersonPicture",
+  "groupId": "Media",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "avatar",
+    "contact photo"
+  ],
+  "docs": [
+    {
+      "title": "PersonPicture - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.Controls.PersonPicture"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/person-picture"
+    }
+  ],
+  "related": [
+    "Image"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "用户头像"
+}

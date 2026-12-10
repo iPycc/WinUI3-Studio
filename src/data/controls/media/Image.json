@@ -1,0 +1,28 @@
+{
+  "id": "Image",
+  "title": "Image",
+  "groupId": "Media",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "picture",
+    "BitmapImage",
+    "photo"
+  ],
+  "docs": [
+    {
+      "title": "Image - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.image"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/images-imagebrushes"
+    }
+  ],
+  "related": [
+    "MediaPlayerElement",
+    "PersonPicture"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "图像控件"
+}

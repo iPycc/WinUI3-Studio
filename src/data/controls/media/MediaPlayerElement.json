@@ -1,0 +1,33 @@
+{
+  "id": "MediaPlayerElement",
+  "title": "MediaPlayerElement",
+  "groupId": "Media",
+  "isNew": false,
+  "isUpdated": true,
+  "tags": [
+    "video",
+    "media player",
+    "audio",
+    "playback"
+  ],
+  "docs": [
+    {
+      "title": "MediaPlayerElement - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.MediaPlayerElement"
+    },
+    {
+      "title": "Media Playback",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/media-playback"
+    },
+    {
+      "title": "Create custom transport controls",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/custom-transport-controls"
+    }
+  ],
+  "related": [
+    "Image",
+    "CaptureElementPreview"
+  ],
+  "fidelity": "native-api",
+  "zhTitle": "媒体播放器"
+}

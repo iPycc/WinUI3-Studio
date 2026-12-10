@@ -1,0 +1,34 @@
+{
+  "id": "ScrollView",
+  "title": "ScrollView",
+  "groupId": "Scrolling",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "pan",
+    "zoom",
+    "scrolling"
+  ],
+  "docs": [
+    {
+      "title": "ScrollView - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.scrollview"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/scroll-controls"
+    }
+  ],
+  "related": [
+    "Viewbox",
+    "Canvas",
+    "Grid",
+    "StackPanel",
+    "RelativePanel",
+    "ParallaxView",
+    "ItemsView",
+    "ScrollViewer"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "现代滚动视图"
+}

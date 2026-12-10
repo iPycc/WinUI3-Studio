@@ -1,0 +1,27 @@
+{
+  "id": "CaptureElementPreview",
+  "title": "Capture Element / Camera Preview",
+  "groupId": "Media",
+  "isNew": true,
+  "isUpdated": false,
+  "tags": [
+    "camera",
+    "webcam"
+  ],
+  "docs": [
+    {
+      "title": "MediaCapture - API",
+      "uri": "https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapture"
+    },
+    {
+      "title": "Camera preview in WinUI 3",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/camera/camera-quickstart-winui3"
+    }
+  ],
+  "related": [
+    "MediaPlayerElement",
+    "Image"
+  ],
+  "fidelity": "native-api",
+  "zhTitle": "相机预览画面"
+}

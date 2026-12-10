@@ -1,0 +1,28 @@
+{
+  "id": "PipsPager",
+  "title": "PipsPager",
+  "groupId": "Scrolling",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "pagination",
+    "dots"
+  ],
+  "docs": [
+    {
+      "title": "PipsPager - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.pipspager"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/pipspager"
+    }
+  ],
+  "related": [
+    "ScrollViewer",
+    "FlipView",
+    "ItemsRepeater"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "圆点分页器"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "InkCanvas",
+  "title": "InkCanvas / InkToolbar",
+  "groupId": "Media",
+  "isNew": true,
+  "isUpdated": false,
+  "tags": [
+    "inking",
+    "drawing",
+    "InkToolbar",
+    "pen",
+    "stylus"
+  ],
+  "docs": [
+    {
+      "title": "InkCanvas - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.inkcanvas"
+    },
+    {
+      "title": "InkToolbar - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.inktoolbar"
+    },
+    {
+      "title": "Inking controls overview",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/ink-controls"
+    }
+  ],
+  "related": [],
+  "fidelity": "native-api",
+  "zhTitle": "墨迹画板"
+}

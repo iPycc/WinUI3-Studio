@@ -7,4 +7,6 @@ import menusAndToolbars from './menusAndToolbars/index.ts';
 import statusAndInfo from './statusAndInfo/index.ts';
 import dialogsAndFlyouts from './dialogsAndFlyouts/index.ts';
 import dateAndTime from './dateAndTime/index.ts';
-export default [basicInput, text, navigation, layout, collections, menusAndToolbars, statusAndInfo, dialogsAndFlyouts, dateAndTime];
+import scrolling from './scrolling/index.ts';
+import media from './media/index.ts';
+export default [basicInput, text, navigation, layout, collections, menusAndToolbars, statusAndInfo, dialogsAndFlyouts, dateAndTime, scrolling, media];

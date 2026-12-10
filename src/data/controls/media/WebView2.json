@@ -1,0 +1,34 @@
+{
+  "id": "WebView2",
+  "title": "WebView2",
+  "groupId": "Media",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "browser",
+    "HTML",
+    "Edge",
+    "web content"
+  ],
+  "docs": [
+    {
+      "title": "WebView2 - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.webview2"
+    },
+    {
+      "title": "WebView2 control",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/webview2"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/microsoft-edge/webview2/get-started/winui"
+    },
+    {
+      "title": "Examples",
+      "uri": "https://github.com/MicrosoftEdge/WebView2Samples"
+    }
+  ],
+  "related": [],
+  "fidelity": "native-api",
+  "zhTitle": "WebView2 浏览器"
+}

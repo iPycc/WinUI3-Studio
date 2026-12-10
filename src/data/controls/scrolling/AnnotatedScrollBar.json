@@ -1,0 +1,27 @@
+{
+  "id": "AnnotatedScrollBar",
+  "title": "AnnotatedScrollBar",
+  "groupId": "Scrolling",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "annotated scroll",
+    "navigation"
+  ],
+  "docs": [
+    {
+      "title": "AnnotatedScrollBar - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.annotatedscrollbar"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/controls/annotated-scrollbar"
+    }
+  ],
+  "related": [
+    "ItemsView",
+    "ScrollView"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "带标注滚动条"
+}

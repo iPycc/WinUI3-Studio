@@ -1,0 +1,25 @@
+{
+  "id": "Sound",
+  "title": "Sound",
+  "groupId": "Media",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "audio",
+    "UI sound",
+    "ElementSoundPlayer"
+  ],
+  "docs": [
+    {
+      "title": "Sound - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.elementsoundplayer"
+    },
+    {
+      "title": "Guidelines",
+      "uri": "https://learn.microsoft.com/windows/apps/develop/ui/sound"
+    }
+  ],
+  "related": [],
+  "fidelity": "native-api",
+  "zhTitle": "空间音效"
+}

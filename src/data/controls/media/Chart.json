@@ -1,0 +1,39 @@
+{
+  "id": "Chart",
+  "title": "Chart",
+  "groupId": "Media",
+  "isNew": false,
+  "isUpdated": false,
+  "tags": [
+    "chart",
+    "graph",
+    "plot",
+    "data visualization",
+    "line chart",
+    "bar chart",
+    "area chart",
+    "time series",
+    "axis",
+    "legend",
+    "analytics",
+    "dashboard",
+    "KPI"
+  ],
+  "docs": [
+    {
+      "title": "Chart - API",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.charts.chart"
+    },
+    {
+      "title": "Microsoft.UI.Xaml.Controls.Charts namespace",
+      "uri": "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.charts"
+    }
+  ],
+  "related": [
+    "ItemsView",
+    "ProgressBar",
+    "TableView"
+  ],
+  "fidelity": "web-sim",
+  "zhTitle": "数据图表"
+}
