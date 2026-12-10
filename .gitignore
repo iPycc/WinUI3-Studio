@@ -1,0 +1,11 @@
+node_modules/
+dist/
+tests/
+coverage/
+*.local
+.env
+.env.*
+!.env.example
+*.log
+.vite/
+/.winui3-git/
