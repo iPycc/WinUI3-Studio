@@ -141,6 +141,12 @@ export function buildWinUI3ProjectZip(windows: WindowDoc[], appResourcesXaml: st
     : firstView ? `new Window { Content = new global::${firstView.className}() }`
     : 'new Window { Content = new Microsoft.UI.Xaml.Controls.Grid() }';
   const documents = windows.map(win => ({ win, xaml: serializeWindowToXaml(win, true, true) }));
+  for (const { win, xaml } of documents) {
+    const parsed = new DOMParser().parseFromString(xaml, 'application/xml');
+    if (parsed.documentElement.localName === 'parsererror' || parsed.getElementsByTagName('parsererror').length) {
+      throw new Error(win.className + ': generated XAML is not valid XML.');
+    }
+  }
   const markup = documents.map(doc => doc.xaml).join('\n') + '\n' + appResourcesXaml;
   const needsToolkit = markup.includes('using:CommunityToolkit.WinUI.Controls');
 
