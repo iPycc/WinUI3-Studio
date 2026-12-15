@@ -12,11 +12,10 @@ export function handleAddItemChild(context: HandleAddItemChildContext, node: Xam
     const menuGroup = node.children.find((c) => c.tag === 'NavigationView.MenuItems');
     const targetId = menuGroup ? menuGroup.id : node.id;
     const newKey = `page_${Date.now().toString(36).slice(-4)}`;
-    onAddChildToNode(targetId, {
-      id: nextNodeId(),
-      tag: 'NavigationViewItem',
-      attrs: { Content: '新页面', Icon: 'Document', Tag: newKey },
-      children: [],
+    const item: XamlNode = { id: nextNodeId(), tag: 'NavigationViewItem',
+      attrs: { Content: '新页面', Icon: 'Document', Tag: newKey }, children: [] };
+    onAddChildToNode(targetId, menuGroup ? item : {
+      id: nextNodeId(), tag: 'NavigationView.MenuItems', attrs: {}, children: [item],
     });
   } else if (node.tag === 'TabView') {
     onAddChildToNode(node.id, {

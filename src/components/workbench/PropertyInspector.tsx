@@ -107,8 +107,12 @@ export const PropertyInspector: React.FC<PropertyInspectorProps> = ({
     else onUpdateNodeAttrs(selectedNode.id, { [key]: val });
   };
 
-  const handleApplyXaml = () =>
+  const handleApplyXaml = () => {
+    if (draft && draft.base !== generatedXaml && !window.confirm(locale === 'en-US'
+      ? 'The canvas changed after this draft was created. Replace it with the draft?'
+      : '草稿创建后画布已修改。确定使用草稿覆盖当前画布吗？')) return;
     handleApplyXamlImpl({ cancelImport, xamlDirty, onLoadFromXaml, xamlDraft, setXamlError, clearDraft });
+  };
 
   const handleBeautifyXaml = () =>
     handleBeautifyXamlImpl({

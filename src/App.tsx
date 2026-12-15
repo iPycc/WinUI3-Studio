@@ -52,6 +52,7 @@ function loadSavedWorkspace(): { windows: WindowDoc[]; activeWindowId: string | 
 
 const AppShell: React.FC = () => {
   const initial = useMemo(() => loadSavedWorkspace(), []);
+  const [saveFailed, setSaveFailed] = useState(false);
   const [activeView, setActiveView] = useState<AppView>('home');
   const [selectedControlId, setSelectedControlId] = useState<string>('Button');
   type Workspace = Pick<typeof initial, 'windows' | 'appResourcesXaml'>;
@@ -100,8 +101,9 @@ const AppShell: React.FC = () => {
     if (history.current === initial && history.future.length === 0 && activeWindowId === initial.activeWindowId) return;
     try {
       localStorage.setItem(STORAGE_KEY, JSON.stringify({ windows, activeWindowId, appResourcesXaml }));
+      setSaveFailed(false);
     } catch {
-      // ignore quota errors
+      setSaveFailed(true);
     }
   }, [history.current, history.future.length, initial, windows, activeWindowId, appResourcesXaml]);
 
@@ -119,8 +121,14 @@ const AppShell: React.FC = () => {
       setActiveWindowId(doc.id);
     } else {
       const targetId = current.find(w => w.id === activeWindowId)?.id ?? current[0].id;
-      commitWindows(prev => prev.map(w =>
-        w.id === targetId ? { ...w, root: appendChildNode(w.root, w.root.id, node) } : w));
+      const target = current.find(w => w.id === targetId)!;
+      const root = appendChildNode(target.root, target.root.id, node);
+      if (root === target.root) {
+        window.alert('当前根控件不支持添加此内容，请先在工作台选择合适的容器。');
+        setActiveView('builder');
+        return;
+      }
+      commitWindows(prev => prev.map(w => w.id === targetId ? { ...w, root } : w));
     }
     setActiveView('builder');
   };
@@ -155,6 +163,9 @@ const AppShell: React.FC = () => {
 
   return (
     <div className="h-screen w-screen overflow-hidden mica-canvas relative">
+      {saveFailed && <div role="alert" className="absolute bottom-4 left-4 right-4 z-50 p-3 rounded bg-[var(--error-bg)] text-[var(--error-fg)]">
+        工作区保存失败 / Workspace could not be saved. 请导出 XAML 或 ZIP 备份。
+      </div>}
       <CapsuleNav
         activeView={activeView}
         onChangeView={setActiveView}

@@ -1,4 +1,5 @@
 import type { WindowDoc } from './xamlEngine';
+import { validateWindowDoc } from './xamlValidator.ts';
 import { generateCodeBehindCs, isXamlClassName, serializeWindowToXaml } from './xamlEngine.ts';
 
 // Zero-dependency standard PKZIP (Store / Method 0) generator for Visual Studio WinUI 3 Project Export
@@ -115,6 +116,14 @@ export function buildZipBlob(entries: ZipEntry[]): Blob {
 
 export function buildWinUI3ProjectZip(windows: WindowDoc[], appResourcesXaml: string): Blob {
   const classes = new Set<string>();
+  const resources = new DOMParser().parseFromString(appResourcesXaml, 'application/xml');
+  if (resources.documentElement.localName !== 'ResourceDictionary' || resources.getElementsByTagName('parsererror').length) {
+    throw new Error('AppResources.xaml must be a valid ResourceDictionary.');
+  }
+  for (const win of windows) {
+    const errors = validateWindowDoc(win, 'en-US').filter(issue => issue.severity === 'error');
+    if (errors.length) throw new Error(win.className + ': ' + errors.map(issue => issue.tag + ': ' + issue.message).join('; '));
+  }
   for (const win of windows) {
     if (!isXamlClassName(win.className) || classes.has(win.className)) {
       throw new Error('Invalid or duplicate x:Class: ' + win.className);
@@ -132,6 +141,12 @@ export function buildWinUI3ProjectZip(windows: WindowDoc[], appResourcesXaml: st
     : firstView ? `new Window { Content = new global::${firstView.className}() }`
     : 'new Window { Content = new Microsoft.UI.Xaml.Controls.Grid() }';
   const documents = windows.map(win => ({ win, xaml: serializeWindowToXaml(win, true, true) }));
+  for (const { win, xaml } of documents) {
+    const parsed = new DOMParser().parseFromString(xaml, 'application/xml');
+    if (parsed.documentElement.localName === 'parsererror' || parsed.getElementsByTagName('parsererror').length) {
+      throw new Error(win.className + ': generated XAML is not valid XML.');
+    }
+  }
   const markup = documents.map(doc => doc.xaml).join('\n') + '\n' + appResourcesXaml;
   const needsToolkit = markup.includes('using:CommunityToolkit.WinUI.Controls');
 

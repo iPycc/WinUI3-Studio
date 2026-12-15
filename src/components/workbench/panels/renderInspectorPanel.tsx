@@ -2,6 +2,7 @@ import React from 'react';
 import type { TranslationKey } from '../../../context/I18nContext';
 import type { WindowDoc, XamlNode } from '../../../utils/xamlEngine';
 import { appendChildNode, deleteXamlNode, updateXamlNode } from '../../../utils/xamlEngine';
+import { XML_NAME } from '../../../utils/xaml/xmlNames';
 import { PropertyInspector } from '../PropertyInspector';
 import type { PanelId } from './definitions';
 
@@ -74,12 +75,15 @@ export function renderInspectorPanel(context: RenderInspectorPanelContext) {
             onChangeAppResourcesXaml={setAppResourcesXaml}
             selectedNode={selectedNode}
             onSelectNode={(id) => setSelectedNodeId(id)}
-            onUpdateNodeAttrs={(id, patch) =>
+            onUpdateNodeAttrs={(id, patch) => {
+              if (Object.keys(patch).some(key => !XML_NAME.test(key))) {
+                showToast('无效的 XAML 属性名'); return;
+              }
               updateActiveWindow((w) => ({
                 ...w,
                 root: updateXamlNode(w.root, id, (n) => ({ ...n, attrs: { ...n.attrs, ...patch } })),
-              }))
-            }
+              }));
+            }}
             onRemoveNodeAttr={(id, key) =>
               updateActiveWindow((w) => ({
                 ...w,
@@ -97,11 +101,15 @@ export function renderInspectorPanel(context: RenderInspectorPanelContext) {
               }))
             }
             onAddChildToNode={(parentId, child) => {
-              updateActiveWindow((w) => ({ ...w, root: appendChildNode(w.root, parentId, child) }));
+              const root = appendChildNode(activeWindow.root, parentId, child);
+              if (root === activeWindow.root) { showToast('目标控件不支持此内容'); return; }
+              updateActiveWindow((w) => ({ ...w, root }));
               setSelectedNodeId(child.id);
             }}
             onDeleteNode={(id) => {
-              updateActiveWindow((w) => ({ ...w, root: deleteXamlNode(w.root, id) }));
+              const root = deleteXamlNode(activeWindow.root, id);
+              if (root === activeWindow.root) { showToast('此内容无法安全删除，请使用 XAML 编辑器'); return; }
+              updateActiveWindow((w) => ({ ...w, root }));
               if (selectedNodeId === id) setSelectedNodeId(activeWindow.root.id);
             }}
             onLoadFromXaml={handleLoadFromXaml}

@@ -81,6 +81,6 @@ npm run build
 npm run test:native
 ```
 
-`npm test` 检查 XAML 文档读写、节点操作、导出内容和布局计算。`npm run build` 执行 TypeScript 检查并构建网页。`npm run test:native` 需要 Windows、.NET SDK 和 Python，会导出测试工程并构建，临时文件写入系统临时目录。
+`npm test` 检查 XAML 文档读写、节点操作、导出内容和布局计算（需要维护者本地未提交的 tests/ 目录）。`npm run build` 执行 TypeScript 检查并构建网页。`npm run test:native` 同样依赖本地 tests/，并需要 Windows、.NET SDK 和 Python，会导出测试工程并构建，临时文件写入系统临时目录。
 
 涉及页面交互时，运行 `npm run dev`，检查相应控件演示、工作台编辑、撤销重做、代码编辑和预览模式。

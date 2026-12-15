@@ -134,7 +134,9 @@ export function handleDropAtTarget(
           if (!removed) return w;
           const { nextRoot: withPages, activePageId } = switchSelectorBarPage(withoutNode, sbNode.id, activeItem.id);
           if (!activePageId) return w;
-          return { ...w, root: appendChildNode(withPages, activePageId, removed) };
+          const root = appendChildNode(withPages, activePageId, removed);
+          if (root === withPages) { showToast('目标控件不支持此内容'); return w; }
+          return { ...w, root };
         });
         return;
       }
@@ -143,10 +145,14 @@ export function handleDropAtTarget(
       const { removed, nextRoot } = extractXamlNode(w.root, existingNodeId);
       if (!removed) return w;
       if (targetId !== nextRoot.id && (position === 'before' || position === 'after')) {
-        return { ...w, root: insertRelativeNode(nextRoot, targetId, removed, position) };
+        const root = insertRelativeNode(nextRoot, targetId, removed, position);
+        if (root === nextRoot) { showToast('目标控件不支持此内容'); return w; }
+        return { ...w, root };
       }
       const containerId = resolveDropTargetId({ ...w, root: nextRoot }, targetId);
-      return { ...w, root: appendChildNode(nextRoot, containerId, removed) };
+      const root = appendChildNode(nextRoot, containerId, removed);
+      if (root === nextRoot) { showToast('目标控件不支持此内容'); return w; }
+      return { ...w, root };
     });
   }
 }
