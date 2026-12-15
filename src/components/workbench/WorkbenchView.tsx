@@ -173,6 +173,7 @@ export const WorkbenchView: React.FC<WorkbenchViewProps> = ({
     insertControlImpl(
       {
         activeWindow,
+        showToast,
         commitWindows,
         setActiveWindowId,
         setSelectedNodeId,
