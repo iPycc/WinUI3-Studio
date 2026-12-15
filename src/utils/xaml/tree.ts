@@ -61,7 +61,7 @@ export function canAppendChild(parent: XamlNode, child: XamlNode): boolean {
       !parent.children.some(existing => existing.tag === child.tag) &&
       !Object.hasOwn(parent.attrs, child.tag.slice(parent.tag.length + 1));
   }
-  const allowed = ITEM_TAGS[parent.tag];
+  const allowed = Object.hasOwn(ITEM_TAGS, parent.tag) ? ITEM_TAGS[parent.tag] : undefined;
   if (allowed) return !Object.hasOwn(parent.attrs, 'ItemsSource') &&
     !Object.hasOwn(parent.attrs, 'TabItemsSource') && allowed.includes(child.tag);
   if (COLLECTION_TAGS.has(parent.tag)) return parent.tag !== 'ItemsRepeater' &&
@@ -73,6 +73,7 @@ export function canAppendChild(parent: XamlNode, child: XamlNode): boolean {
   if (explicit) return canAppendChild(explicit, child);
   const visual = parent.children.filter(c => !c.tag.includes('.'));
   // Imported single-content controls are not silently restructured.
+  if (visual.length === 1 && visual[0].tag === 'StackPanel' && !canAppendChild(visual[0], child)) return false;
   if (parent.imported && visual.length && visual[0].tag !== 'StackPanel') return false;
   return SINGLE_CHILD_CONTAINERS.has(parent.tag) || visual.length === 0;
 }
@@ -143,9 +144,11 @@ function appendPreparedNode(root: XamlNode, parentId: string, child: XamlNode): 
       if (contentChildren.length >= 1) {
         // Wrap existing + new child inside a clean StackPanel so WinUI single-child rule is ALWAYS respected!
         const wrapperId = nextNodeId();
-        const textAfter = node.textAfter && Object.fromEntries(
-          propChildren.filter(c => Object.hasOwn(node.textAfter!, c.id)).map(c => [c.id, node.textAfter![c.id]])
-        );
+        const textAfter = node.textAfter && { ...node.textAfter };
+        if (textAfter) {
+          textAfter[wrapperId] = contentChildren.map(c => textAfter[c.id] ?? '').join('');
+          for (const c of contentChildren) delete textAfter[c.id];
+        }
         return {
           ...node,
           textAfter,
