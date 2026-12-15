@@ -74,7 +74,9 @@ export function setupKeyboardShortcuts(context: SetupKeyboardShortcutsContext) {
       e.preventDefault();
       const cloned = cloneXamlNode(copiedNodeRef.current);
       const targetId = resolveDropTargetId(activeWindow, null);
-      updateActiveWindow((w) => ({ ...w, root: appendChildNode(w.root, targetId, cloned) }));
+      const root = appendChildNode(activeWindow.root, targetId, cloned);
+      if (root === activeWindow.root) { showToast('目标控件不支持此内容'); return; }
+      updateActiveWindow((w) => ({ ...w, root }));
       setSelectedNodeId(cloned.id);
       showToast(`已粘贴 <${cloned.tag}>`);
       return;
@@ -83,7 +85,9 @@ export function setupKeyboardShortcuts(context: SetupKeyboardShortcutsContext) {
     if ((e.key === 'Delete' || e.key === 'Backspace') && selectedNode && selectedNode.id !== activeWindow.root.id) {
       e.preventDefault();
       const tag = selectedNode.tag;
-      updateActiveWindow((w) => ({ ...w, root: deleteXamlNode(w.root, selectedNode.id) }));
+      const root = deleteXamlNode(activeWindow.root, selectedNode.id);
+      if (root === activeWindow.root) { showToast('此内容无法安全删除，请使用 XAML 编辑器'); return; }
+      updateActiveWindow((w) => ({ ...w, root }));
       setSelectedNodeId(activeWindow.root.id);
       showToast(`已删除 <${tag}>`);
     }
