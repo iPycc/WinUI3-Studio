@@ -14,6 +14,7 @@ import {
 
 interface InsertControlContext {
   activeWindow: WindowDoc;
+  showToast: (message: string) => void;
   commitWindows: (update: (docs: WindowDoc[]) => WindowDoc[]) => void;
   setActiveWindowId: React.Dispatch<React.SetStateAction<string | null>>;
   setSelectedNodeId: React.Dispatch<React.SetStateAction<string | null>>;
@@ -31,6 +32,7 @@ export function insertControl(
 ) {
   const {
     activeWindow,
+    showToast,
     commitWindows,
     setActiveWindowId,
     setSelectedNodeId,
@@ -66,7 +68,9 @@ export function insertControl(
       if (activeItem) {
         const { nextRoot, activePageId } = switchSelectorBarPage(activeWindow.root, sbNode.id, activeItem.id);
         if (activePageId) {
-          updateActiveWindow((w) => ({ ...w, root: appendChildNode(nextRoot, activePageId, node) }));
+          const root = appendChildNode(nextRoot, activePageId, node);
+          if (root === nextRoot) { showToast('目标控件不支持此内容'); return; }
+          updateActiveWindow((w) => ({ ...w, root }));
           setSelectedNodeId(node.id);
           setMobileToolsOpen(false);
           return;
@@ -75,12 +79,11 @@ export function insertControl(
     }
   }
 
-  if (targetId && targetId !== activeWindow.root.id && (position === 'before' || position === 'after')) {
-    updateActiveWindow((w) => ({ ...w, root: insertRelativeNode(w.root, targetId, node, position) }));
-  } else {
-    const containerId = resolveDropTargetId(activeWindow, targetId);
-    updateActiveWindow((w) => ({ ...w, root: appendChildNode(w.root, containerId, node) }));
-  }
+  const root = targetId && targetId !== activeWindow.root.id && (position === 'before' || position === 'after')
+    ? insertRelativeNode(activeWindow.root, targetId, node, position)
+    : appendChildNode(activeWindow.root, resolveDropTargetId(activeWindow, targetId), node);
+  if (root === activeWindow.root) { showToast('目标控件不支持此内容'); return; }
+  updateActiveWindow((w) => ({ ...w, root }));
   setSelectedNodeId(node.id);
   setMobileToolsOpen(false);
 }
