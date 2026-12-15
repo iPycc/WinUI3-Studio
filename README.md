@@ -54,4 +54,4 @@ npm run preview
 
 组件演示按控件拆分，工作台按状态、操作、面板和控件渲染分别组织。控件资料按类别存放，每个控件使用独立 JSON 文件。目录说明和修改入口见 [项目结构与维护](docs/project-structure.md)。
 
-运行 `npm test` 检查 XAML 和布局逻辑，运行 `npm run build` 检查类型并生成网页。Windows 上安装 .NET SDK 和 Python 后，可运行 `npm run test:native` 检查导出工程的构建。
+运行 `npm run build` 检查类型并生成网页。`npm test` 与 `npm run test:native` 依赖维护者本地的 `tests/` 目录（未纳入 Git），普通克隆不包含这些测试。原生工程验收需要在 Windows 上解压导出的 ZIP，使用 Visual Studio 或 .NET SDK 还原、构建和运行。
