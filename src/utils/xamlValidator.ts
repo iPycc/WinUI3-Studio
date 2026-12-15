@@ -65,9 +65,10 @@ export function validateWindowDoc(win: WindowDoc, locale: Locale = 'zh-CN'): Xam
     }
 
     const directChildren = node.children.filter(child => !child.tag.includes('.'));
-    if (SINGLE_CHILD_CONTAINERS.has(tag) || ['SplitView', 'NavigationView', 'Button', 'DropDownButton', 'HyperlinkButton', 'RepeatButton', 'ToggleButton', 'SplitButton', 'ToggleSplitButton', 'CheckBox', 'RadioButton', 'ContentControl'].includes(tag)) {
+    if (SINGLE_CHILD_CONTAINERS.has(tag) || ['Window', 'Page', 'UserControl', 'SplitView', 'NavigationView', 'Button', 'DropDownButton', 'HyperlinkButton', 'RepeatButton', 'ToggleButton', 'SplitButton', 'ToggleSplitButton', 'CheckBox', 'RadioButton', 'ContentControl'].includes(tag)) {
       const explicit = node.children.some(child => [tag + '.Content', tag + '.Child'].includes(child.tag.split(':').at(-1)!));
-      if (directChildren.length > 1 || ((explicit || Object.hasOwn(attrs, 'Content') || Object.hasOwn(attrs, 'Child')) && directChildren.length > 0)) {
+      const explicitContent = node.children.find(child => [tag + '.Content', tag + '.Child'].includes(child.tag.split(':').at(-1)!));
+      if ((explicitContent && (Object.hasOwn(attrs, 'Content') || Object.hasOwn(attrs, 'Child'))) || directChildren.length > 1 || ((explicit || Object.hasOwn(attrs, 'Content') || Object.hasOwn(attrs, 'Child')) && directChildren.length > 0)) {
         report(node, `${tag} has more than one content value. Group visual children in a panel.`,
           `${tag} 的内容只能设置一次，可使用面板容纳多个可视子元素。`);
       }
