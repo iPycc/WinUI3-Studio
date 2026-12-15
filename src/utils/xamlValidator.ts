@@ -1,6 +1,7 @@
 import type { Locale } from '../context/I18nContext';
 import type { WindowDoc, XamlNode } from './xamlEngine.ts';
 import { createsXamlNameScope, isCSharpIdentifier, isXamlClassName, SINGLE_CHILD_CONTAINERS } from './xamlEngine.ts';
+import { XML_NAME } from './xaml/xmlNames.ts';
 import { getWinUIEvents } from './winuiPropertySchema.ts';
 
 export interface XamlValidationIssue {
@@ -25,6 +26,19 @@ export function validateWindowDoc(win: WindowDoc, locale: Locale = 'zh-CN'): Xam
     if (node.id === win.rootMarkup?.contentId && node !== win.root) node = win.root;
     if (createsXamlNameScope(node)) scope = new Set();
     const attrs = node.attrs;
+    for (const key of Object.keys(attrs)) {
+      if (!XML_NAME.test(key)) report(node, `Invalid attribute name: ${key}`, `无效的属性名：${key}`);
+    }
+    if (!XML_NAME.test(node.tag)) report(node, 'Invalid element name.', '无效的元素名。');
+    const propertyNames = new Set<string>();
+    for (const child of node.children) {
+      if (!child.tag.startsWith(node.tag + '.')) continue;
+      const property = child.tag.slice(node.tag.length + 1);
+      if (propertyNames.has(property) || Object.hasOwn(attrs, property)) {
+        report(node, `Property ${property} is set more than once.`, `属性 ${property} 被重复设置。`);
+      }
+      propertyNames.add(property);
+    }
     const tag = node.tag.split(':').at(-1)!;
     const namespaceDeclarations = Object.entries(attrs).filter(([key]) => key.startsWith('xmlns:'));
     if (namespaceDeclarations.length) {
@@ -51,9 +65,9 @@ export function validateWindowDoc(win: WindowDoc, locale: Locale = 'zh-CN'): Xam
     }
 
     const directChildren = node.children.filter(child => !child.tag.includes('.'));
-    if (SINGLE_CHILD_CONTAINERS.has(tag) || tag === 'SplitView') {
+    if (SINGLE_CHILD_CONTAINERS.has(tag) || ['SplitView', 'NavigationView', 'Button', 'DropDownButton', 'HyperlinkButton', 'RepeatButton', 'ToggleButton', 'SplitButton', 'ToggleSplitButton', 'CheckBox', 'RadioButton', 'ContentControl'].includes(tag)) {
       const explicit = node.children.some(child => [tag + '.Content', tag + '.Child'].includes(child.tag.split(':').at(-1)!));
-      if (directChildren.length > 1 || (explicit && directChildren.length > 0)) {
+      if (directChildren.length > 1 || ((explicit || Object.hasOwn(attrs, 'Content') || Object.hasOwn(attrs, 'Child')) && directChildren.length > 0)) {
         report(node, `${tag} has more than one content value. Group visual children in a panel.`,
           `${tag} 的内容只能设置一次，可使用面板容纳多个可视子元素。`);
       }
