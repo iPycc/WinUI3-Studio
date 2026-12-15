@@ -66,6 +66,16 @@ function retainDesignMetadata(previous: XamlNode, current: XamlNode): XamlNode {
   return { ...current, children, navigationTargetId: current.navigationTargetId ?? previous.navigationTargetId };
 }
 
+function remapContentPlaceholder(node: XamlNode, previousId: string | undefined, nextId: string): XamlNode {
+  if (node.id === previousId) return { ...node, id: nextId };
+  const textAfter = node.textAfter && { ...node.textAfter };
+  if (textAfter && previousId && Object.hasOwn(textAfter, previousId)) {
+    textAfter[nextId] = textAfter[previousId];
+    if (previousId !== nextId) delete textAfter[previousId];
+  }
+  return { ...node, textAfter, children: node.children.map(child => remapContentPlaceholder(child, previousId, nextId)) };
+}
+
 export function applyParsedXaml(win: WindowDoc, parsed: ParsedXaml): WindowDoc {
   return {
     ...win,
@@ -76,7 +86,9 @@ export function applyParsedXaml(win: WindowDoc, parsed: ParsedXaml): WindowDoc {
     backdrop: parsed.backdrop ?? win.backdrop,
     rootMarkup: parsed.rootMarkup ? {
       ...parsed.rootMarkup, title: parsed.title ?? win.title, className: parsed.className ?? win.className,
-    } : win.rootMarkup,
+    } : win.rootMarkup ? { ...win.rootMarkup, contentId: win.rootMarkup.contentId ? parsed.root.id : undefined,
+      emptyRootId: win.rootMarkup.contentId ? undefined : win.rootMarkup.emptyRootId,
+      wrapper: remapContentPlaceholder(win.rootMarkup.wrapper, win.rootMarkup.contentId, parsed.root.id) } : undefined,
   };
 }
 
